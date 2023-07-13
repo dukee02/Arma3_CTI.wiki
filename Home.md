@@ -1,12 +1,11 @@
-Welcome to the Arma3_CTI wiki!
+Welcome to the VIO-BECTI wiki!
 
-Our project:
+Our CTI project:
 Our goal is, based on Benny's work (which is an early port of the Arma2 version), to complete this CTI and develop it in some parts of it. However, without disregarding the basic idea of combined warfare too much.
-BECTI basic version without mod support, just start ArmA3 and go, no extra download necessary. Also no CDLC support, only Arma3 DLC like APEX are supported!
 
 VIO-BECTI features:
  - Highly customizable mission.
- - Persistent, as save can be activated.
+ - Persistent save can be activated.
  - Integrated loadout manager for air units.
  - Vehicle Appearance Manager (GUI) by UNIT_normal
  - Simple AI groups for small communities switchable.
