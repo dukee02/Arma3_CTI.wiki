@@ -2,14 +2,14 @@
 ![MouseWheelMenu](https://github.com/dukee02/Arma3_CTI/blob/main/WikiPictures/MouseWheelMenu.jpg)
 The main entry poit to all BECTI functions are the mousewheel-menue.
 
-# Command Menu
+# 1. Command Menu
 ![CommandMenu](https://github.com/dukee02/Arma3_CTI/blob/main/WikiPictures/CommandMenu.jpg)
 
-# Options Menu
+# 2. Options Menu
 ![OptionsMenu](https://github.com/dukee02/Arma3_CTI/blob/main/WikiPictures/OptionsMenu.jpg)
 
-# Factory Menu
+# 3. Factory Menu
 ![FactoryMenu](https://github.com/dukee02/Arma3_CTI/blob/main/WikiPictures/FactoryMenu.jpg)
 
-# Equipment / Gear Purchase Menu
+# 4. Equipment / Gear Purchase Menu
 ![GearPurchaseMenu](https://github.com/dukee02/Arma3_CTI/blob/main/WikiPictures/GearPurchaseMenu.jpg)
