@@ -1,5 +1,7 @@
 Welcome to the VIO-BECTI wiki!
 
+![Vanilla-BECTI-Thumpnails](https://github.com/dukee02/Arma3_CTI/blob/main/Vanilla-BECTI-Thumpnails/VanillaCTI_all.jpg)
+
 Our CTI project:
 Our goal is, based on Benny's work (which is an early port of the Arma2 version), to complete this CTI and develop it in some parts of it. However, without disregarding the basic idea of combined warfare too much.
 
