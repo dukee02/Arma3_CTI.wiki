@@ -8,28 +8,28 @@ You see the most needed menues here in a light blue font color.
 ![CommandMenu](https://github.com/dukee02/Arma3_CTI/blob/main/WikiPictures/CommandMenu.jpg)
 In the Command Menu are the further menues, mostly for the commander.
 
-Ressources, an overview about the Teams balance.
-Teams (Cmd only), simple controlling of the AI teams.
-Map Command (Cmd only), direct control of the AI teams.
-Upgrades, shws current researches, only cmd can start new research.
-Base Management (Cmd only), handle placed structures, salvagers and workers.
-Team Request (Cmd only), handle requests from teams to the cmd.
-Artillery, opens the BECTI Arty computer if not deactiveated in parameters.
-Voting, starts a new comander vote.
+*Ressources, an overview about the Teams balance.
+*Teams (Cmd only), simple controlling of the AI teams.
+*Map Command (Cmd only), direct control of the AI teams.
+*Upgrades, shws current researches, only cmd can start new research.
+*Base Management (Cmd only), handle placed structures, salvagers and workers.
+*Team Request (Cmd only), handle requests from teams to the cmd.
+*Artillery, opens the BECTI Arty computer if not deactiveated in parameters.
+*Voting, starts a new comander vote.
 
 # 2. Options Menu
 ![OptionsMenu](https://github.com/dukee02/Arma3_CTI/blob/main/WikiPictures/OptionsMenu.jpg)
 In the Options Menu you can see basic side infos about the current mission. First the active commander, your money, ... and some other menues.
 
 Online Help, shows a small info about the mission gameplay, after everything is included to the wiki it will contain the link to this wiki.
-Video Settings, here you can lower some basic graphics if you system has less power.
-Pylon Manager, this is our system to manage the weaponry of helis and planes, mabe later other vehicles too.
-Transfer Ressources, where you can give other teams some money to support them.
-Unflip Nearest Vehicle, simply unflip the vehicle next to you.
-Service Menu, your main menue to restock you vehicles HP, ammo, fuel.
-AI Management, the menue to disband your AI-teammates, all other displayed options aren't working!
-Units Camers, in this menu you can check what you teammates do and you can unflip AI vehicles if stuck.
-Satellite Camera, disabled option maybe will come back again if balance is clearified.
+*Video Settings, here you can lower some basic graphics if you system has less power.
+*Pylon Manager, this is our system to manage the weaponry of helis and planes, mabe later other vehicles too.
+*Transfer Ressources, where you can give other teams some money to support them.
+*Unflip Nearest Vehicle, simply unflip the vehicle next to you.
+*Service Menu, your main menue to restock you vehicles HP, ammo, fuel.
+*AI Management, the menue to disband your AI-teammates, all other displayed options aren't working!
+*Units Camers, in this menu you can check what you teammates do and you can unflip AI vehicles if stuck.
+*Satellite Camera, disabled option maybe will come back again if balance is clearified.
 
 # 3. Factory Menu
 ![FactoryMenu](https://github.com/dukee02/Arma3_CTI/blob/main/WikiPictures/FactoryMenu.jpg)
