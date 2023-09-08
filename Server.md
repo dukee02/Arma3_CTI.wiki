@@ -16,7 +16,7 @@ For a advanced server config you need to have knowledge about this parts: https:
 
 `CTI_PERSISTANT = 0;`
 
-## CTI_SAVE_PERIODE  "PERSIST: Save periode in seconds"
+## CTI_SAVE_PERIODE "PERSIST: Save periode in seconds"
 - 300 "5min"
 - 600 "10 min"
 - 900 "15 min"
