@@ -6,7 +6,7 @@ For a advanced server config you need to have knowledge about this parts: https:
 
 # BECTI Vanilla
 ## CTI_PERSISTANT "PERSIST: Mode"
-´
+`
 - -3 "Reset (1 Save for each mission)"
 - -2 "Reset (1 Save for each era VIO-BECTI-Vanilla)"
 - -1 "Reset (1 Save for all VIO-BECTIs)"
@@ -14,4 +14,4 @@ For a advanced server config you need to have knowledge about this parts: https:
 - 1 "Enabled (1 Save for all VIO-BECTIs)"
 - 2 "Enabled (1 Save for each era VIO-BECTI-Vanilla)"
 - 3 "Enabled (1 Save for each mission)"
-´
+`
