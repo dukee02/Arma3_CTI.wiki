@@ -155,19 +155,22 @@ default: `CTI_VEHICLES_AIR_AT = 10;`
 
 default: `CTI_ECONOMY_LEVEL_DEFENSE = 10;`
 
-## UPGRADE: Pre researched Factory level (Barracks,Wheeled,Tracked,Air,Naval,Gear)
+## UPGRADE: Pre researched Factory level
+(Barracks,Wheeled,Tracked,Air,Naval,Gear)
 - 0 - 9 "start with level x (or max)"
 
 default: `CTI_FACTORY_LEVEL_PRESET = 0;`
 
-## UPGRADE: Pre researched level (Air FFAR,Air AT,Air AA,Towns,Supply,Defense)
+## UPGRADE: Pre researched level
+(Air FFAR,Air AT,Air AA,Towns,Supply,Defense)
 - 0 - 9 "start with level x (or max)"
 - 111000
 The level presets ar special parameters, in the background only on dedicated servers you can set them more precisely. To do this start with a leading 1 followed for the other 6 digits a values of 1-9. If the first digit isn't a 0 you can ignore the leading 1 to have only 6 digits like the default value.
 
 default: `CTI_ECONOMY_LEVEL_PRESET = 111000;`
 
-## UPGRADE: Max Time needed for upgrades (concerns higher tier upgrades)
+## UPGRADE: Max Time needed for upgrades
+(concerns higher tier upgrades)
 - 300 "300s"
 - 400 "400s"
 - 500 "500s"
