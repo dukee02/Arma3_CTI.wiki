@@ -13,5 +13,5 @@ For a advanced server config you need to have knowledge about this parts: https:
 - 1 "Enabled (1 Save for all VIO-BECTIs)"
 - 2 "Enabled (1 Save for each era VIO-BECTI-Vanilla)"
 - 3 "Enabled (1 Save for each mission)"
+`CTI_PERSISTANT = 0;`
 
-    CTI_PERSISTANT = 0;
