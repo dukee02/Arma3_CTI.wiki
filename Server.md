@@ -5,7 +5,8 @@ Basic Arma3 server setup required: https://community.bistudio.com/wiki/Arma_3:_D
 For a advanced server config you need to have knowledge about this parts: https://community.bistudio.com/wiki/Arma_3:_Server_Config_File
 
 # BECTI Vanilla
-## CTI_PERSISTANT "PERSIST: Mode"
+## PERSIST: Mode
+Set the amount of saves you will store on your server, from one single save for ALL VIO-BECTIs (you've better use the reset for new missions) up to store every map and ara in a single save. All saves got stored in the server.vars.armaprofile file locates same as this file: https://community.bistudio.com/wiki/server.armaprofile
 - -3 "Reset (1 Save for each mission)"
 - -2 "Reset (1 Save for each era VIO-BECTI-Vanilla)"
 - -1 "Reset (1 Save for all VIO-BECTIs)"
@@ -16,7 +17,8 @@ For a advanced server config you need to have knowledge about this parts: https:
 
 `CTI_PERSISTANT = 0;`
 
-## CTI_SAVE_PERIODE "PERSIST: Save periode in seconds"
+## PERSIST: Save periode in seconds
+Simply sets the periode the save should sheduled (but can be delayed on larger serverload)
 - 300 "5min"
 - 600 "10 min"
 - 900 "15 min"
