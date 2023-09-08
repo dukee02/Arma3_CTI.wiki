@@ -60,7 +60,7 @@ default: `CTI_CAMO_ACTIVATION  = 0;`
 
 default: `CTI_GUER_TOWNS  = 0;`
 
-FLAG: Flagtexture of the West-Side";
+## FLAG: Flagtexture of the West-Side";
 - 0 "Standard Blue"
 - 1 "NATO"
 - 2 "CSAT"
@@ -75,36 +75,56 @@ FLAG: Flagtexture of the West-Side";
 
 default: `CTI_WEST_FLAG = 0;`
 
-FLAG: Flagtexture of the East-Side
+## FLAG: Flagtexture of the East-Side
 - see West-Side
 
 default: `CTI_EAST_FLAG  = 0;`
 
-FLAG: Flagtexture of the Independent-Side
+## FLAG: Flagtexture of the Independent-Side
 - see West-Side
 
 default: `CTI_GUER_FLAG = 0;`
 
 ## UPGRADE: Max Level Gear
-## UPGRADE: Max Level Infantry
 Sets the max allowed researchable tech for both sides.
 - 0 - 9 (depends on activated stuff, gets adjust to lower)
 - 10 "Automatic Maximum"
 
 default: `CTI_ECONOMY_LEVEL_GEAR = 10;`
+
+## UPGRADE: Max Level Infantry
+Sets the max allowed researchable tech for both sides.
+- 0 - 9 (depends on activated stuff, gets adjust to lower)
+- 10 "Automatic Maximum"
+
 default: `CTI_ECONOMY_LEVEL_INFANTRY = 10;`
 
 ## UPGRADE: Max Level Wheeled
-## UPGRADE: Max Level Tracked
-## UPGRADE: Max Level Naval
-## UPGRADE: Max Level Air
 - -1 "Disable this units"
 - 0 - 9  (depends on activated stuff, gets adjust to lower)
 - 10 "Automatic Maximum"
 
 default: `CTI_ECONOMY_LEVEL_WHEELED = 10;`
+
+## UPGRADE: Max Level Tracked
+- -1 "Disable this units"
+- 0 - 9  (depends on activated stuff, gets adjust to lower)
+- 10 "Automatic Maximum"
+
 default: `CTI_ECONOMY_LEVEL_TRACKED = 10;`
+
+## UPGRADE: Max Level Naval
+- -1 "Disable this units"
+- 0 - 9  (depends on activated stuff, gets adjust to lower)
+- 10 "Automatic Maximum"
+
 default: `CTI_ECONOMY_LEVEL_NAVAL = 10;`
+
+## UPGRADE: Max Level Air
+- -1 "Disable this units"
+- 0 - 9  (depends on activated stuff, gets adjust to lower)
+- 10 "Automatic Maximum"
+
 default: `CTI_ECONOMY_LEVEL_AIR = 10;`
 
 ## UNITS_UPGRADE: Aircraft Basic equipment
