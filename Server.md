@@ -1,8 +1,7 @@
-Serversetup and param description
+In our VIO-BECTI you have a lot options to setup you mission you've like to play, make it easier or harder, if you have a very good server you can let more units spawn and so on. But before you can set it up this you have to know how to setup a Arma3 server from scratch, these two links will tell you everyting about that.
 
-Basic Arma3 server setup required: https://community.bistudio.com/wiki/Arma_3:_Dedicated_Server
-
-For a advanced server config you need to have knowledge about this parts: https://community.bistudio.com/wiki/Arma_3:_Server_Config_File
+1. Basic Arma3 server setup required: https://community.bistudio.com/wiki/Arma_3:_Dedicated_Server
+2. For a advanced server config you need to have knowledge about this parts: https://community.bistudio.com/wiki/Arma_3:_Server_Config_File
 
 # BECTI Vanilla
 ## PERSIST: Mode
