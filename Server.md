@@ -61,34 +61,34 @@ default: `CTI_CAMO_ACTIVATION  = 0;`
 default: `CTI_GUER_TOWNS  = 0;`
 
 FLAG: Flagtexture of the West-Side";
-0"Standard Blue"
-1"NATO"
-2"CSAT"
-3"AAF"
-4"CTRG"
-5"FIA"
-6"US"
-7"UK"
-8"UNO"
-9"LDF"
-10"Livonia"
+- 0 "Standard Blue"
+- 1 "NATO"
+- 2 "CSAT"
+- 3 "AAF"
+- 4 "CTRG"
+- 5 "FIA"
+- 6 "US"
+- 7 "UK"
+- 8 "UNO"
+- 9 "LDF"
+- 10 "Livonia"
 
 default: `CTI_WEST_FLAG = 0;`
 
 FLAG: Flagtexture of the East-Side
-see West-Side
+- see West-Side
 
 default: `CTI_EAST_FLAG  = 0;`
 
 FLAG: Flagtexture of the Independent-Side
-see West-Side
+- see West-Side
 
 default: `CTI_GUER_FLAG = 0;`
 
 ## UPGRADE: Max Level Gear
 ## UPGRADE: Max Level Infantry
-Sets the max allowed researchable tech for both sides (depends on activated stuff, gets adjust to lower).
-- 0 - 9
+Sets the max allowed researchable tech for both sides.
+- 0 - 9 (depends on activated stuff, gets adjust to lower)
 - 10 "Automatic Maximum"
 
 default: `CTI_ECONOMY_LEVEL_GEAR = 10;`
@@ -99,7 +99,7 @@ default: `CTI_ECONOMY_LEVEL_INFANTRY = 10;`
 ## UPGRADE: Max Level Naval
 ## UPGRADE: Max Level Air
 - -1 "Disable this units"
-- 0 - 9
+- 0 - 9  (depends on activated stuff, gets adjust to lower)
 - 10 "Automatic Maximum"
 
 default: `CTI_ECONOMY_LEVEL_WHEELED = 10;`
@@ -107,181 +107,182 @@ default: `CTI_ECONOMY_LEVEL_TRACKED = 10;`
 default: `CTI_ECONOMY_LEVEL_NAVAL = 10;`
 default: `CTI_ECONOMY_LEVEL_AIR = 10;`
 
+## UNITS_UPGRADE: Aircraft Basic equipment
+Sets the max reseachable tier of unguided rocket and bombs 
+- -1 "No basic Rockets/Bombs"
+- 0 - 9 (depends on activated stuff, gets adjust to lower)
+- 10 "Automatic Maximum"
 
-	class CTI_VEHICLES_AIR_FFAR {
-		title = "UNITS_UPGRADE: Aircraft Basic equipment (depends on activated stuff, gets adjust to lower)";
-		values[] = {-1,0,1,2,3,4,5,6,7,8,9,10};
-		texts[] = {"No basic Rockets/Bombs","0","1","2","3","4","5","6","7","8","9","Automatic Maximum"};
-		default = 10;
-	};
-	class CTI_VEHICLES_AIR_AA {
-		title = "UNITS_UPGRADE: Aircraft AA Missiles (depends on activated stuff, gets adjust to lower)";
-		values[] = {-1,0,1,2,3,4,5,6,7,8,9,10};
-		texts[] = {"No AA Missiles","0","1","2","3","4","5","6","7","8","9","Automatic Maximum"};
-		default = 10;
-	};
-	class CTI_VEHICLES_AIR_AT {
-		title = "UNITS_UPGRADE: Aircraft advanced AT Missiles (depends on activated stuff, gets adjust to lower)";
-		values[] = {-1,0,1,2,3,4,5,6,7,8,9,10};
-		texts[] = {"No advanced AT Missiles","0","1","2","3","4","5","6","7","8","9","Automatic Maximum"};
-		default = 10;
-	};
-	class CTI_ECONOMY_LEVEL_DEFENSE {
-		title = "UPGRADE: Max Level Defense (depends on activated stuff, gets adjust to lower)";
-		values[] = {0,1,2,3,4,5,6,7,8,9,10};
-		texts[] = {"0","1","2","3","4","5","6","7","8","9","Automatic Maximum"};
-		default = 10;
-	};
-	/*class CTI_VEHICLES_AIR_CM {
-		title = "UNITS: Aircraft Countermeasures";
-		values[] = {0,1,2};
-		texts[] = {"Disabled","Enabled with Upgrade","Enabled"};
-		default = 2;
-	};*/
-	class CTI_FACTORY_LEVEL_PRESET {
-		title = "UPGRADE: Pre researched Factory level (Barracks,Wheeled,Tracked,Air,Naval,Gear)";
-		values[] = {0,1,2,3,4,5,6,7,8,9};
-		texts[] = {"start with 0","start with level 1 (or max)","start with level 2 (or max)","start with level 3 (or max)","start with level 4 (or max)","start with level 5 (or max)","start with level 6 (or max)","start with level 7 (or max)","start with level 8 (or max)","start with level 9 (or max)"};
-		default = 0;
-	};
-	class CTI_ECONOMY_LEVEL_PRESET {
-		title = "UPGRADE: Pre researched level (Air FFAR,Air AT,Air AA,Towns,Supply,Defense)";
-		values[] = {0,1,2,3,4,5,6,7,8,9,111000};
-		texts[] = {"start with no bombs/rockets","start with level 1 (or max)","start with level 2 (or max)","start with level 3 (or max)","start with level 4 (or max)","start with level 5 (or max)","start with level 6 (or max)","start with level 7 (or max)","start with level 8 (or max)","start with level 9 (or max)","Basic Air ammo researched"};
-		default = 111000;
-	};
-	class CTI_ECONOMY_UPGRADE_TIMECAP {
-		title = "UPGRADE: Max Time needed for upgrades (concerns higher tier upgrades)";
-		values[] = {300,400,500,600,700,800,900,1000,1100,1200};
-		texts[] = {"300s","400s","500s","600s","700s","800s","900s","1000s","1100s","1200s"};
-		default = 600;
-	};
-	class CTI_ECONOMY_TIME_MULTI {
-		title = "UPGRADE: Buildtime multiplier min = base/2 | max = base*20 (times base = Inf:[2s]|Wheeled,Ship:[5s]|Tracked,Air:[10s])";
-		values[] = {1,2,3,4,5,6,8,10};
-		texts[] = {"1","2","3","4","5","6","8","10"};
-		default = 4;
-	};
-	class SEPERATOR_AI {
-		title = "============ AI ============";
-		values[] = {0,1};
-		texts[] = {"",""};
-		default = 0;
-	};
-	class CTI_AI_TEAMS_JIP_PRESERVE {
-		title = "AI: Keep units on JIP";
-		values[] = {0,1};
-		texts[] = {"No","Yes"};//{"Disabled","Enabled"};
-		default = 0;
-	};
-	class CTI_AI_COMMANDER_ENABLED {
-		title = "AI: Commander";
-		values[] = {0,1};
-		texts[] = {"Disabled", "Enabled"};
-		default = 1;
-	};
-	class CTI_AI_PLAYER_TEAMS_GROUPSIZE {
-		title = "AI: Team Size (Player)";
-		values[] = {2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,35,40,45,50,60,70,80,90,100};
-		texts[] = {"2","4","6","8","10","12","14","16","18","20","22","24","26","28","30","35","40","45","50","60","70","80","90","100"};
-		default = 10;
-	};
-	class CTI_AI_SKILL_BASE {
-		title = "AI: Skill (all AI units)";
-		values[] = {0,1,2,3,4};
-		texts[] = {"Novice","Rookie","Recruit","Veteran","Expert"};
-		default = 2;
-	};
-	class SEPERATOR_BASE {
-		title = "============ Base ============";
-		values[] = {0,1};
-		texts[] = {"",""};
-		default = 0;
-	};
-	class CTI_BASE_AREA_MAX {
-		title = "BASE: Maximum Size (Area)";
-		values[] = {0,1,2,3,4,5,6,7,8};
-		texts[] = {"Disabled","1","2","3","4","5","6","7","8"};
-		default = 4;
-	};
-	class CTI_BASE_DEFENSES_AUTO_LIMIT {
-		title = "BASE: Auto Manned Defenses";
-		values[] = {0,5,10,15,20,25,30,35,40,45,50};
-		texts[] = {"Disabled","5","10","15","20","25","30","35","40","45","50"};
-		default = 30;
-	};
-	class CTI_BASE_DEFENSES_AUTO_RANGE {
-		title = "BASE: Auto Defenses Range";
-		values[] = {50,100,150,200,250,300,350,400,450,500,600,700,800,900,1000};
-		texts[] = {"50m","100m","150m","200m","250m","300m","350m","400m","450m","500m","600m","700m","800m","900m","1000m"};
-		default = 500;
-	};
-	class CTI_BASE_HQ_DEPLOY_COST {
-		title = "BASE: HQ Deploy Cost";
-		values[] = {500,600,700,800,900,1000,2000,3000,4000,5000,10000};
-		texts[] = {"$500","$600","$700","$800","$900","$1000","$2000","$3000","$4000","$5000","$10000"};
-		default = 1000;
-	};
-	class CTI_BASE_HQ_REPAIR {
-		title = "BASE: HQ Repairable";
-		values[] = {0,1};
-		texts[] = {"Disabled","Enabled"};
-		default = 1;
-	};
-	class CTI_BASE_STRUCTURE_RESELL_RATIO {
-		title = "BASE: Structure resell ratio";
-		values[] = {0,10,20,30,40,50,60,70,80,90,100};
-		texts[] = {"0%","10%","20%","30%","40%","50%","60%","70%","80%","90%","100%"};
-		default = 50;
-	};
-	class CTI_BASE_BUILDING_DAMAGE_SYSTEM {
-		title = "BASE: Handle Building destruction";
-		values[] = {0,1,2,3};
-		texts[] = {"delete building","repair building, no penalty","repair building with full prise, if can paied","repair building with half prise, if can paied"};
-		default = 0;
-	};
-	class CTI_BASE_FOB_MAX {
-		title = "BASE: FOB Limit";
-		values[] = {0,1,2,3,4,5,6,7,8,9,10};
-		texts[] = {"Disabled","1","2","3","4","5","6","7","8","9","10"};
-		default = 6;
-	};
-	class CTI_BASE_START_TOWN {
-		title = "BASE: Start Near towns";
-		values[] = {0,1000,2000,3000,4000};
-		texts[] = {"Disabled","1 KM","2 KM","3 KM","4 KM"};
-		default = 2000;
-	};
-	class CTI_BASE_STARTUP_PLACEMENT {
-		title = "BASE: Start-up Placement";
-		values[] = {100000,1000,2000,4000,6000,8000,10000};
-		texts[] = {"Use Default","1 KM","2 KM","4 KM","6 KM","8 KM","10 KM"};
-		default = 6000;
-	};
-	class CTI_BASE_WORKERS_LIMIT {
-		title = "BASE: Worker Limit (Automatical repairs Buildings and Vehicles over time)";
-		values[] = {5,10,15,20,30,40,50};
-		texts[] = {"5","10","15","20","30","40","50"};
-		default = 20;
-	};
-	class SEPERATOR_ECONOMY {
-		title = "============ Economy ============";
-		values[] = {0,1};
-		texts[] = {"",""};
-		default = 0;
-	};
-	class CTI_ECONOMY_INCOME_CYCLE {
-		title = "INCOME: Delay";
-		values[] = {30,45,60,90,120,150,180,300};
-		texts[] = {"30 Seconds","45 Seconds","01:00 Minutes","01:30 Minutes","02:00 Minutes","02:30 Minutes","03:00 Minutes","05:00 Minutes"};
-		default = 120;
-	};
-	class CTI_ECONOMY_CURRENCY_SYSTEM {
-		title = "INCOME: Currency";
-		values[] = {0,1};
-		texts[] = {"Money and Supply","only Money"};
-		default = 0;
-	};
+default: `CTI_VEHICLES_AIR_FFAR = 10;`
+
+## UNITS_UPGRADE: Aircraft AA Missiles
+- -1 "No AA Missiles"
+- 0 - 9 (depends on activated stuff, gets adjust to lower)
+- 10 "Automatic Maximum"
+
+default: `CTI_VEHICLES_AIR_AA = 10;`
+
+## UNITS_UPGRADE: Aircraft advanced AT Missiles
+- -1 "No advanced AT Missiles"
+- 0 - 9 (depends on activated stuff, gets adjust to lower)
+- 10 "Automatic Maximum"
+
+default: `CTI_VEHICLES_AIR_AT = 10;`
+
+## UPGRADE: Max Level Defense
+- 0 - 9 (depends on activated stuff, gets adjust to lower)
+- 10 "Automatic Maximum"
+
+default: `CTI_ECONOMY_LEVEL_DEFENSE = 10;`
+
+## UPGRADE: Pre researched Factory level (Barracks,Wheeled,Tracked,Air,Naval,Gear)
+- 0 - 9 "start with level x (or max)"
+
+default: `CTI_FACTORY_LEVEL_PRESET = 0;`
+
+## UPGRADE: Pre researched level (Air FFAR,Air AT,Air AA,Towns,Supply,Defense)
+- 0 - 9 "start with level x (or max)"
+- 111000
+The level presets ar special parameters, in the background only on dedicated servers you can set them more precisely. To do this start with a leading 1 followed for the other 6 digits a values of 1-9. If the first digit isn't a 0 you can ignore the leading 1 to have only 6 digits like the default value.
+
+default: `CTI_ECONOMY_LEVEL_PRESET = 111000;`
+
+## UPGRADE: Max Time needed for upgrades (concerns higher tier upgrades)
+- 300 "300s"
+- 400 "400s"
+- 500 "500s"
+- 600 "600s"
+- 700 "700s"
+- 800 "800s"
+- 900 "900s"
+- 1000 "1000s"
+- 1100 "1100s"
+- 1200 "1200s"
+
+default: `CTI_ECONOMY_UPGRADE_TIMECAP = 600;`
+
+## UPGRADE: Buildtime multiplier
+min = base/2 | max = base*20 (times base = Inf:[2s]|Wheeled,Ship:[5s]|Tracked,Air:[10s])
+- 1 - 6
+- 8
+- 10
+
+default: `CTI_ECONOMY_TIME_MULTI = 4;`
+
+## AI: Keep units on JIP
+- 0 "No"
+- 1 "Yes"
+
+default: `CTI_AI_TEAMS_JIP_PRESERVE = 0;`
+
+## AI: Commander
+- 0 "Disabled"
+- 1 "Enabled"
+
+default: `CTI_AI_COMMANDER_ENABLED = 1;`
+
+## AI: Team Size (Player)";
+- 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,35,40,45,50,60,70,80,90,100
+
+default: `CTI_AI_PLAYER_TEAMS_GROUPSIZE = 10;`
+
+## AI: Skill (all AI units)";
+- 0 "Novice"
+- 1 "Rookie"
+- 2 "Recruit"
+- 3 "Veteran"
+- 4 "Expert"
+
+default: `CTI_AI_SKILL_BASE = 2;`
+
+## BASE: Maximum Size (Area)
+- 0 - 8
+
+default: `CTI_BASE_AREA_MAX = 4;`
+
+## BASE: Auto Manned Defenses
+- 0,5,10,15,20,25,30,35,40,45,50
+
+default: `CTI_BASE_DEFENSES_AUTO_LIMIT = 30;`
+
+## BASE: Auto Defenses Range in m
+- 50,100,150,200,250,300,350,400,450,500,600,700,800,900,1000
+
+default: `CTI_BASE_DEFENSES_AUTO_RANGE = 500;`
+
+## BASE: HQ Deploy Cost in Supply
+- 500,600,700,800,900,1000,2000,3000,4000,5000,10000
+
+default: `CTI_BASE_HQ_DEPLOY_COST = 1000;`
+
+## BASE: HQ Repairable
+- 0 "Disabled"
+- 1 "Enabled"
+
+default: `CTI_BASE_HQ_REPAIR = 1;`
+
+## BASE: Structure resell ratio in %
+- 0,10,20,30,40,50,60,70,80,90,100
+
+default: `CTI_BASE_STRUCTURE_RESELL_RATIO = 50;`
+
+## BASE: Handle Building destruction
+- 0 "delete building"
+- 1 "repair building, no penalty"
+- 2 "repair building with full prise, if can paied"
+- 3 "repair building with half prise, if can paied"
+
+default: `CTI_BASE_BUILDING_DAMAGE_SYSTEM = 0;`
+
+## BASE: FOB Limit
+- 0 - 10
+
+default: `CTI_BASE_FOB_MAX = 6;`
+
+## BASE: Start Near towns
+- 0 "Disabled"
+- 1000 "1 KM"
+- 2000 "2 KM"
+- 3000 "3 KM"
+- 4000 "4 KM"
+
+default: `CTI_BASE_START_TOWN = 2000;`
+
+## BASE: Start-up Placement";
+- 100000 "Use Default"
+- 1000 "1 KM"
+- 2000 "2 KM"
+- 4000 "4 KM"
+- 6000 "6 KM"
+- 8000 "8 KM"
+- 10000 "10 KM"
+
+default: `CTI_BASE_STARTUP_PLACEMENT = 6000;`
+
+## BASE: Worker Limit
+(Automatical repairs Buildings and Vehicles over time)
+- 5,10,15,20,30,40,50
+
+default: `CTI_BASE_WORKERS_LIMIT = 20;`
+
+## INCOME: Delay
+- 30 "30 Seconds"
+- 45 "45 Seconds"
+- 60 "01:00 Minutes"
+- 90 "01:30 Minutes"
+- 120 "02:00 Minutes"
+- 150 "02:30 Minutes"
+- 180 "03:00 Minutes"
+- 300 "05:00 Minutes"
+
+default: `CTI_ECONOMY_INCOME_CYCLE = 120;`
+
+## INCOME: Currency
+- 0 "Money and Supply"
+- 1 "only Money"
+
+default: `CTI_ECONOMY_CURRENCY_SYSTEM = 0;`
+
 	class CTI_VEHICLES_BOUNTY {
 		title = "INCOME: Bounty upon entity killed";
 		values[] = {0,10,20,30,40,50,60};
