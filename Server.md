@@ -15,7 +15,7 @@ Set the amount of saves you will store on your server, from one single save for 
 - 2 "Enabled (1 Save for each era VIO-BECTI-Vanilla)"
 - 3 "Enabled (1 Save for each mission)"
 
-`CTI_PERSISTANT = 0;`
+default: `CTI_PERSISTANT = 0;`
 
 ## PERSIST: Save periode in seconds
 Simply sets the periode the save should sheduled (but can be delayed on larger serverload)
@@ -28,5 +28,5 @@ Simply sets the periode the save should sheduled (but can be delayed on larger s
 - 2700 "45 min"
 - 3600 "60 min"
 
-`CTI_SAVE_PERIODE = 900;`
+default: `CTI_SAVE_PERIODE = 900;`
 
