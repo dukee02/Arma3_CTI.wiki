@@ -4,6 +4,8 @@ In our VIO-BECTI you have a lot options to setup you mission you've like to play
 2. For a advanced server config you need to have knowledge about this parts: https://community.bistudio.com/wiki/Arma_3:_Server_Config_File
 
 # BECTI Vanilla
+The vanilla setup you can use for the other versions too. WW2 and Cold-War have some specific thing more added, but the vanilla parameters are the same.
+
 ## PERSIST: Mode
 Set the amount of saves you will store on your server, from one single save for ALL VIO-BECTIs (you've better use the reset for new missions) up to store every map and ara in a single save. All saves got stored in the server.vars.armaprofile file locates same as this file: https://community.bistudio.com/wiki/server.armaprofile
 - -3 "Reset (1 Save for each mission)"
