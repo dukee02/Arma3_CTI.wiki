@@ -471,6 +471,7 @@ default: `CTI_GAMEPLAY_TEAMSTACK_DISABLE = 0;`
 default: `CTI_GAMEPLAY_TEAMSWAP_DISABLE = 0;`
 
 ## GAMEPLAY: Fieldrepair
+Fieldrepair is a option by [STELS]Zealot to repair a vehicle once for free on the field witout an repair vehicle rearby.
 - 0 "Disabled"
 - 1 "Enabled"
 
@@ -491,12 +492,14 @@ See part Damage Modeling: https://community.bistudio.com/wiki/Arma_3:_Revive
 default: `UNCONSCIOUS_STATE_MODE = 0;`
 
 ## RESPAWN: AI Members
+Can you take over an AI team member?
 - 0 "Disabled"
 - 1 "Enabled"
 
 default: `CTI_RESPAWN_AI = 1;`
 
 ## RESPAWN: Camps
+Say who can respawn on the town camps.
 - 0 "Disabled"
 - 1 "Classic"
 - 2 "Nearby Camps"
@@ -505,6 +508,7 @@ default: `CTI_RESPAWN_AI = 1;`
 default: `CTI_RESPAWN_CAMPS_MODE = 1;`
 
 ## RESPAWN: Enemy near
+Prevents respawn if enemys are near or not.
 - 0 "Disabled"
 - 1 "West | East"
 - 2 "West | East | Resistance"
@@ -517,6 +521,7 @@ default: `CTI_RESPAWN_CAMPS_RULE_MODE = 2;`
 default: `CTI_RESPAWN_TIMER = 20;`
 
 ## RESPAWN: Penalty
+Say what your death costs you to get your gear back.
 - 0 "Disabled"
 - 1 "Default Gear"
 - 2 "Full Gear Price"
@@ -526,6 +531,7 @@ default: `CTI_RESPAWN_TIMER = 20;`
 default: `CTI_RESPAWN_PENALTY = 2;`
 
 ## RESPAWN: Structure Range (FOB/Town camps)
+Sets the respawn range.
 - 500,750,1000,1500,2000,2500,3000,4000 in Meters
 
 default: `CTI_RESPAWN_FOB_RANGE = 1000;`
@@ -542,6 +548,7 @@ default: `CTI_RESPAWN_MOBILE = 1;`
 default: `CTI_RESPAWN_MOBILE_RANGE = 600;`
 
 ## TOWNS: Amount
+How many towns are active on the map, see the map entry to check the differences.
 - 0 "Extra Small"
 - 1 "Small"
 - 2 "Large"
@@ -556,12 +563,14 @@ default: `CTI_RESPAWN_MOBILE_RANGE = 600;`
 default: `CTI_TOWNS_AMOUNT = 9;`
 
 ## TOWNS: Camps
+Prevents camp spawns.
 - 0 "Disabled"
 - 1 "Enabled"
 
 default: `CTI_TOWNS_CAMPS_CREATE = 1;`
 
 ## TOWNS: Capture Mode (Camps)
+What is needed to capture the towns main depot.
 - 0 "Classic"
 - 1 "Threshold"
 - 2 "All Camps are Required"
@@ -569,6 +578,7 @@ default: `CTI_TOWNS_CAMPS_CREATE = 1;`
 default: `CTI_TOWNS_CAPTURE_MODE = 1;`
 
 ## TOWNS: Equipment Purchase
+Changes if you can purchase equipment in towns and where.
 - 0 "Disabled"
 - 1 "Camps"
 - 2 "Depot"
@@ -577,16 +587,19 @@ default: `CTI_TOWNS_CAPTURE_MODE = 1;`
 default: `CTI_TOWNS_GEAR = 2;`
 
 ## TOWNS: Protection Range for Base building
+Prevents base building near towns.
 - 0,100,250,500,750,1000,1250,1500 in Meters
 
 default: `CTI_TOWNS_BUILD_PROTECTION_RANGE = 0;`
 
 ## TOWNS: Max Time before town units despawn
+How long stay the town active before the units despawn.
 - 300,600,900,1200,1500,1800 in Seconds
 
 default: `CTI_TOWNS_ACTIVE_TIME = 300;`
 
 ## TOWNS: Occupation
+The max amount of units can spawn for these towns.
 - 0 "Disabled"
 - 1 "Light"
 - 2 "Medium"
@@ -596,6 +609,7 @@ default: `CTI_TOWNS_ACTIVE_TIME = 300;`
 default: `CTI_TOWNS_OCCUPATION = 2;`
 
 ## TOWNS: Independent
+The max amount of units can spawn for these towns.
 - 0 "Disabled"
 - 1 "Light"
 - 2 "Medium"
@@ -605,18 +619,20 @@ default: `CTI_TOWNS_OCCUPATION = 2;`
 default: `CTI_TOWNS_RESISTANCE = 1;`
 
 ## TOWNS: Purchase Infantry
+Set if you can hire soldiers in towns.
 - 0 "Disabled"
 - 1 "Enabled"
 
 default: `CTI_UNITS_TOWN_PURCHASE = 1;`
 
 ## TOWNS: Distance of precaptured Towns
-applies on Startingmodes with [Border] tag
+Applies on Startingmodes with [Border] tag.
 - 0,1000,2000,3000,4000,5000,6000,7000,8000,9000,10000,12000,15000 in Meters
 
 default: `CTI_TOWNS_CAPTURED_DISTANCE = 2000;`
 
 ## TOWNS: Starting Mode
+Sets the startup town splitting between the sides.
 - -1 "pre defined"
 - 0 "Resistance"
 - 1 "50% East, 50% West"
@@ -632,6 +648,7 @@ default: `CTI_TOWNS_CAPTURED_DISTANCE = 2000;`
 default: `CTI_TOWNS_STARTING_MODE = 0;`
 
 ## TOWNS: Vehicle Lock
+Sets if the town vehicles are locked, to prevent stealing these.
 - 0 "Unlocked"
 - 1 "Locked (Independent)"
 - 2 "Locked (Occupation)"
@@ -640,12 +657,14 @@ default: `CTI_TOWNS_STARTING_MODE = 0;`
 default: `CTI_TOWNS_VEHICLES_LOCK = 0;`
 
 ## UNITS: Show Map Infantry
+Shows a small yellow infantry marker on the map for your sides infantry units,
 - 0 "Disabled"
 - 1 "Enabled"
 
 default: `CTI_MARKERS_INFANTRY = 0;`
 
 ## UNITS: Stamina Systems
+Disables some parts of the Arma3 stamina and weapon sway system.
 - 0 "Enabled"
 - 1 "Disabled Fatigue"
 - 2 "+ disable stamina (weapon sway)"
@@ -659,6 +678,7 @@ default: `CTI_UNITS_FATIGUE = 0;`
 default: `CTI_VEHICLES_SALVAGE_INDEPENDENT_MAX = 2;`
 
 ## UNITS: Vehicles Reycling Delay
+Deletes empty vehicles after a few seconds, atm disabled in some parts!
 - 60,120,180,240,300,600,1200,1800,2400,3000,3600 in Seconds
 
 default: `CTI_VEHICLES_EMPTY_TIMEOUT = 1200;`
@@ -673,6 +693,7 @@ Sets the desired terrain resolution in meters.
 default: `CTI_GRAPHICS_TG_MAX = 20;`
 
 ## VISUAL: View Distance
+over all max view distance, made for balance
 - 1000,1500,2000,2500,3000,3500,4000,4500,5000 in Meters
 
 default: `CTI_GRAPHICS_VD_MAX = 4000;`
@@ -688,19 +709,21 @@ default: `CTI_AI_TEAMS_ENABLED = 0;`
 default: `CTI_AI_TEAMS_GROUPSIZE = 10;`
 
 ## AI Vehicles locked?
+If you want to load AI vehiles with igiload, it must be unlocked.
 - 0 "Disabled - needed if you want to transport AI Teams"
 - 1 "Enabled (default)"
 
 default: `CTI_AI_VEHICLE_LOCK = 1;`
 
 ## SPECIAL: Enable Rescue Vehicle as Salvager
+A special option to enable lights and/or sirens on salvagers if they are rescue vehicles.
 - 0 "Disabled"
 - 1 "Enabled"
 - 2 "Enabled with siren"
 
 default: `CTI_SALVAGE_SPECIAL = 0;`
 
-## LOG: Set level of Logging";
+## LOG: Set level of Logging
 - 0 "Error"
 - 1 "Warning"
 - 2 "Information"
