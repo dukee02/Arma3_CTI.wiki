@@ -476,231 +476,234 @@ default: `CTI_GAMEPLAY_TEAMSWAP_DISABLE = 0;`
 
 default: `CTI_FIELDREPAIR_ENABLED = 0;`
 
+## Arma3 Revive Mode
+See: https://community.bistudio.com/wiki/Arma_3:_Revive
+- 0 Disabled
+- 1 Enabled for all players
 
-	class SEPERATOR_RESPAWN {
-		title = "============ Respawn ============";
-		values[] = {0,1};
-		texts[] = {"",""};
-		default = 0;
-	};
-	class REVIVE_MODE {
-		title = $STR_A3_ReviveMode;
-		isGlobal = 1;
-		values[] = {0,1};
-		texts[] = {$STR_A3_Disabled,$STR_A3_EnabledForAllPlayers};
-		default = 0;
-		function = "bis_fnc_paramReviveMode";
-	};
-	class UNCONSCIOUS_STATE_MODE {
-		title = $STR_A3_IncapacitationMode;
-		isGlobal = 1;
-		values[] = {0,1};
-		texts[] = {$STR_A3_Basic,$STR_A3_Advanced};
-		default = 0;
-		function = "bis_fnc_paramReviveUnconsciousStateMode";
-	};
-	class CTI_RESPAWN_AI {
-		title = "RESPAWN: AI Members";
-		values[] = {0,1};
-		texts[] = {"Disabled","Enabled"};
-		default = 1;
-	};
-	class CTI_RESPAWN_CAMPS_MODE {
-		title = "RESPAWN: Camps";
-		values[] = {0,1,2,3};
-		texts[] = {"Disabled","Classic","Nearby Camps","Occupation Only"};
-		default = 1;
-	};
-	class CTI_RESPAWN_CAMPS_RULE_MODE {
-		title = "RESPAWN: Enemy near";
-		values[] = {0,1,2};
-		texts[] = {"Disabled","West | East","West | East | Resistance"};
-		default = 2;
-	};
-	class CTI_RESPAWN_TIMER {
-		title = "RESPAWN: Delay";
-		values[] = {15,20,25,30,35,40,45,50,55,60};
-		texts[] = {"15 Seconds","20 Seconds","25 Seconds","30 Seconds","35 Seconds","40 Seconds","45 Seconds","50 Seconds","55 Seconds","60 Seconds"};
-		default = 20;
-	};
-	class CTI_RESPAWN_PENALTY {
-		title = "RESPAWN: Penalty";
-		values[] = {0,1,2,3,4};
-		texts[] = {"Disabled","Default Gear","Full Gear Price","1/2 Gear Price","1/4 Gear Price"};
-		default = 2;
-	};
-	class CTI_RESPAWN_FOB_RANGE {
-		title = "RESPAWN: Structure Range (FOB/Town camps)";
-		values[] = {500,750,1000,1500,2000,2500,3000,4000};
-		texts[] = {"0.50 KM","0.75 KM","1 KM","1.5 KM","2 KM","2.5 KM","3 KM","4 KM"};
-		default = 1000;
-	};
-	class CTI_RESPAWN_MOBILE {
-		title = "RESPAWN: Mobile";
-		values[] = {0,1};
-		texts[] = {"Disabled","Enabled"};
-		default = 1;
-	};
-	class CTI_RESPAWN_MOBILE_RANGE {
-		title = "RESPAWN: Mobile Range (AI/Medical vehicles)";
-		values[] = {50,100,150,200,250,300,350,400,450,500,550,600,650,700,750,800,850,900,950,1000,1500,2000};
-		texts[] = {"50m","100m","150m","200m","250m","300m","350m","400m","450m","500m","550m","600m","650m","700m","750m","800m","850m","900m","950m","1000m","1500m","2000m"};
-		default = 600;
-	};
-	class SEPERATOR_TOWNS {
-		title = "============ Towns ============";
-		values[] = {0,1};
-		texts[] = {"",""};
-		default = 0;
-	};
-	class CTI_TOWNS_AMOUNT {
-		title = "TOWNS: Amount";
-		values[] = {0,1,2,3,4,5,6,7,8,9};
-		texts[] = {"Extra Small","Small","Medium","Large","SpecialMode 1 (Full if no setup defined)","SpecialMode 2 (Full if no setup defined)","SpecialMode 3 (Full if no setup defined)","SpecialMode 4 (Full if no setup defined)","Parameter (Full if no param set)","Full"};
-		default = 9;
-	};
-	class CTI_TOWNS_CAMPS_CREATE {
-		title = "TOWNS: Camps";
-		values[] = {0,1};
-		texts[] = {"Disabled","Enabled"};
-		default = 1;
-	};
-	class CTI_TOWNS_CAPTURE_MODE {
-		title = "TOWNS: Capture Mode (Camps)";
-		values[] = {0,1,2};
-		texts[] = {"Classic","Threshold","All Camps are Required"};
-		default = 1;
-	};
-	class CTI_TOWNS_GEAR {
-		title = "TOWNS: Equipment Purchase";
-		values[] = {0,1,2,3};
-		texts[] = {"Disabled","Camps","Depot","Camps and Depot"};
-		default = 2;
-	};
-	class CTI_TOWNS_BUILD_PROTECTION_RANGE {
-		title = "TOWNS: Protection Range for Base building";
-		values[] = {0,100,250,500,750,1000,1250,1500};
-		texts[] = {"0m","100m","250m","500m","750m","1000m","1250m","1500m"};
-		default = 0;
-	};
-	class CTI_TOWNS_ACTIVE_TIME {
-		title = "TOWNS: Max Time before town units despawn";
-		values[] = {300,600,900,1200,1500,1800};
-		texts[] = {"5min","10min","15min","20min","25min","30min"};
-		default = 300;
-	};
-	class CTI_TOWNS_OCCUPATION {
-		title = "TOWNS: Occupation";
-		values[] = {0,1,2,3,4};
-		texts[] = {"Disabled","Light","Medium","Hard","Impossible"};
-		default = 3;
-	};
-	class CTI_TOWNS_RESISTANCE {
-		title = "TOWNS: Independent";
-		values[] = {0,1,2,3,4};
-		texts[] = {"Disabled","Light","Medium","Hard","Impossible"};
-		default = 2;
-	};
-	class CTI_UNITS_TOWN_PURCHASE {
-		title = "TOWNS: Purchase Infantry";
-		values[] = {0,1};
-		texts[] = {"Disabled","Enabled"};
-		default = 1;
-	};
-	class CTI_TOWNS_CAPTURED_DISTANCE {
-		title = "TOWNS: Distance of precaptured Towns (applies on Startingmodes with [Border] tag)";
-		values[] = {0,1000,2000,3000,4000,5000,6000,7000,8000,9000,10000,12000,15000};
-		texts[] = {"0 or if needed, the next town","1000","2000","3000","4000","5000","6000","7000","8000","9000","10000","12000","15000"};
-		default = 2000;
-	};
-	class CTI_TOWNS_STARTING_MODE {
-		title = "TOWNS: Starting Mode";
-		values[] = {-1,0,1,2,3,4,5,6,7,8,9};
-		texts[] = {"pre defined","Resistance","50% East, 50% West", "Nearby Towns", "Random Towns (25% East, 25% West, 50% Res)","Coop at East side [Border]","Coop at East side, rest 50:50 [Border]","Coop at East side, rest 50:50 shuffled [Border]","Coop at West side [Border]","Coop at West side, rest 50:50 [Border]","Coop at West side, rest 50:50 shuffled [Border]"};
-		default = 0;
-	};
-	class CTI_TOWNS_VEHICLES_LOCK {
-		title = "TOWNS: Vehicle Lock";
-		values[] = {0,1,2,3};
-		texts[] = {"Unlocked","Locked (Independent)","Locked (Occupation)","Locked (Independent and Occupation)"};
-		default = 0;
-	};
-	class SEPERATOR_OTHER {
-		title = "============ Other ============";
-		values[] = {0,1};
-		texts[] = {"",""};
-		default = 0;
-	};
-	class CTI_MARKERS_INFANTRY {
-		title = "UNITS: Show Map Infantry";
-		values[] = {0,1};
-		texts[] = {"Disabled","Enabled"};
-		default = 0;
-	};
-	class CTI_UNITS_FATIGUE {
-		title = "UNITS: Stamina Systems";
-		values[] = {0,1,2,3};
-		texts[] = {"Enabled","Disabled Fatigue","+ disable stamina (weapon sway)","+ disabled -AimPrecision- coefficient"};
-		default = 0;
-	};
-	class CTI_VEHICLES_SALVAGE_INDEPENDENT_MAX {
-		title = "Units: Independent Salvager Limit";
-		values[] = {1,2,3,4,5,6,7,8,9,10};
-		texts[] = {"1","2","3","4","5","6","7","8","9","10"};
-		default = 2;
-	};
-	class CTI_VEHICLES_EMPTY_TIMEOUT {
-		title = "UNITS: Vehicles Reycling Delay";
-		values[] = {60,120,180,240,300,600,1200,1800,2400,3000,3600};
-		texts[] = {"1 Minute","2 Minutes","3 Minutes","4 Minutes","5 Minutes","10 Minutes","20 Minutes","30 Minutes","40 Minutes","50 Minutes","1 Hour"};
-		default = 1200;
-	};
-	class CTI_GRAPHICS_TG_MAX {
-		title = "VISUAL: Terrain Grid";
-		values[] = {10,20,30,50};
-		texts[] = {"Far","Medium","Short","Free"};
-		default = 20;
-	};
-	class CTI_GRAPHICS_VD_MAX {
-		title = "VISUAL: View Distance";
-		values[] = {1000,1500,2000,2500,3000,3500,4000,4500,5000};
-		texts[] = {"1 KM","1.5 KM","2 KM","2.5 KM","3 KM","3.5 KM","4 KM","4.5 KM","5 KM"};
-		default = 4000;
-	};
-	class SEPARATOR_LOG {
-		title = "=========================== DEBUG ============================";
-		values[] = {1};
-		texts[] = {""};
-		default = 1;
-	};
-	class CTI_AI_TEAMS_ENABLED {
-		title = "AI: Teams (Coop disables AI on player side)";
-		values[] = {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15};
-		texts[] = {"Disabled", "1 Slot", "2 Slots", "3 Slots", "4 Slots", "5 Slots", "6 Slots", "7 Slots", "8 Slots", "9 Slot", "10 Slots", "11 Slots", "12 Slots", "13 Slots", "14 Slots", "15 Slots"};
-		default = 0;
-	};
-	class CTI_AI_TEAMS_GROUPSIZE {
-		title = "AI: Team Size (AI)";
-		values[] = {2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,35,40,45,50,60,70,80,90,100};
-		texts[] = {"2","4","6","8","10","12","14","16","18","20","22","24","26","28","30","35","40","45","50","60","70","80","90","100"};
-		default = 10;
-	};
-	class CTI_AI_VEHICLE_LOCK {
-		title = "AI Vehicles locked?";
-		values[] = {0,1};
-		texts[] = {"Disabled - needed if you want to transport AI Teams","Enabled (default)"};
-		default = 1;
-	};
-	class CTI_SALVAGE_SPECIAL {
-		title = "SPECIAL: Enable Rescue Vehicle as Salvager";
-		values[] = {0,1,2};
-		texts[] = {"Disabled","Enabled","Enabled with siren"};
-		default = 0;
-	};
-	class CTI_Log_Level {
-		title = "LOG: Set level of Logging";
-		values[] = {0,1,2,3};
-		texts[] = {"Error","Warning","Information","Debug"};
-		default = 0;
-	};
-};
+default: `REVIVE_MODE = 0;`
+
+## Arma3 Unconscious State Mode
+See part Damage Modeling: https://community.bistudio.com/wiki/Arma_3:_Revive
+- 0 Basic
+- 1 Advanced
+
+default: `UNCONSCIOUS_STATE_MODE = 0;`
+
+## RESPAWN: AI Members
+- 0 "Disabled"
+- 1 "Enabled"
+
+default: `CTI_RESPAWN_AI = 1;`
+
+## RESPAWN: Camps
+- 0 "Disabled"
+- 1 "Classic"
+- 2 "Nearby Camps"
+- 3 "Occupation Only"
+
+default: `CTI_RESPAWN_CAMPS_MODE = 1;`
+
+## RESPAWN: Enemy near
+- 0 "Disabled"
+- 1 "West | East"
+- 2 "West | East | Resistance"
+
+default: `CTI_RESPAWN_CAMPS_RULE_MODE = 2;`
+
+## RESPAWN: Delay
+- 15,20,25,30,35,40,45,50,55,60 in Seconds
+
+default: `CTI_RESPAWN_TIMER = 20;`
+
+## RESPAWN: Penalty
+- 0 "Disabled"
+- 1 "Default Gear"
+- 2 "Full Gear Price"
+- 3 "1/2 Gear Price"
+- 4 "1/4 Gear Price"
+
+default: `CTI_RESPAWN_PENALTY = 2;`
+
+## RESPAWN: Structure Range (FOB/Town camps)
+- 500,750,1000,1500,2000,2500,3000,4000 in Meters
+
+default: `CTI_RESPAWN_FOB_RANGE = 1000;`
+
+## RESPAWN: Mobile
+- 0 "Disabled"
+- 1 "Enabled"
+
+default: `CTI_RESPAWN_MOBILE = 1;`
+
+## RESPAWN: Mobile Range (AI/Medical vehicles)
+- 50,100,150,200,250,300,350,400,450,500,550,600,650,700,750,800,850,900,950,1000,1500,2000 in Meters
+
+default: `CTI_RESPAWN_MOBILE_RANGE = 600;`
+
+## TOWNS: Amount
+- 0 "Extra Small"
+- 1 "Small"
+- 2 "Large"
+- 3 "SpecialMode 1 (Full if no setup defined)"
+- 4 "SpecialMode 2 (Full if no setup defined)"
+- 5 "SpecialMode 3 (Full if no setup defined)"
+- 6 "SpecialMode 4 (Full if no setup defined)"
+- 7 "SpecialMode 5 (Full if no setup defined)"
+- 8 "SpecialMode 6 (Full if no setup defined)"
+- 9 "Full"
+
+default: `CTI_TOWNS_AMOUNT = 9;`
+
+## TOWNS: Camps
+- 0 "Disabled"
+- 1 "Enabled"
+
+default: `CTI_TOWNS_CAMPS_CREATE = 1;`
+
+## TOWNS: Capture Mode (Camps)
+- 0 "Classic"
+- 1 "Threshold"
+- 2 "All Camps are Required"
+
+default: `CTI_TOWNS_CAPTURE_MODE = 1;`
+
+## TOWNS: Equipment Purchase
+- 0 "Disabled"
+- 1 "Camps"
+- 2 "Depot"
+- 3 "Camps and Depot"
+
+default: `CTI_TOWNS_GEAR = 2;`
+
+## TOWNS: Protection Range for Base building
+- 0,100,250,500,750,1000,1250,1500 in Meters
+
+default: `CTI_TOWNS_BUILD_PROTECTION_RANGE = 0;`
+
+## TOWNS: Max Time before town units despawn
+- 300,600,900,1200,1500,1800 in Seconds
+
+default: `CTI_TOWNS_ACTIVE_TIME = 300;`
+
+## TOWNS: Occupation
+- 0 "Disabled"
+- 1 "Light"
+- 2 "Medium"
+- 3 "Hard"
+- 4 "Impossible"
+
+default: `CTI_TOWNS_OCCUPATION = 2;`
+
+## TOWNS: Independent
+- 0 "Disabled"
+- 1 "Light"
+- 2 "Medium"
+- 3 "Hard"
+- 4 "Impossible"
+
+default: `CTI_TOWNS_RESISTANCE = 1;`
+
+## TOWNS: Purchase Infantry
+- 0 "Disabled"
+- 1 "Enabled"
+
+default: `CTI_UNITS_TOWN_PURCHASE = 1;`
+
+## TOWNS: Distance of precaptured Towns
+applies on Startingmodes with [Border] tag
+- 0,1000,2000,3000,4000,5000,6000,7000,8000,9000,10000,12000,15000 in Meters
+
+default: `CTI_TOWNS_CAPTURED_DISTANCE = 2000;`
+
+## TOWNS: Starting Mode
+- -1 "pre defined"
+- 0 "Resistance"
+- 1 "50% East, 50% West"
+- 2 "Nearby Towns"
+- 3 "Random Towns (25% East, 25% West, 50% Res)"
+- 4 "Coop at East side [Border]"
+- 5 "Coop at East side, rest 50:50 [Border]"
+- 6 "Coop at East side, rest 50:50 shuffled [Border]"
+- 7 "Coop at West side [Border]"
+- 8 "Coop at West side, rest 50:50 [Border]"
+- 9 "Coop at West side, rest 50:50 shuffled [Border]"
+
+default: `CTI_TOWNS_STARTING_MODE = 0;`
+
+## TOWNS: Vehicle Lock
+- 0 "Unlocked"
+- 1 "Locked (Independent)"
+- 2 "Locked (Occupation)"
+- 3 "Locked (Independent and Occupation)"
+
+default: `CTI_TOWNS_VEHICLES_LOCK = 0;`
+
+## UNITS: Show Map Infantry
+- 0 "Disabled"
+- 1 "Enabled"
+
+default: `CTI_MARKERS_INFANTRY = 0;`
+
+## UNITS: Stamina Systems
+- 0 "Enabled"
+- 1 "Disabled Fatigue"
+- 2 "+ disable stamina (weapon sway)"
+- 3 "+ disabled -AimPrecision- coefficient"
+
+default: `CTI_UNITS_FATIGUE = 0;`
+
+## Units: Independent Salvager Limit
+- 1,2,3,4,5,6,7,8,9,10
+
+default: `CTI_VEHICLES_SALVAGE_INDEPENDENT_MAX = 2;`
+
+## UNITS: Vehicles Reycling Delay
+- 60,120,180,240,300,600,1200,1800,2400,3000,3600 in Seconds
+
+default: `CTI_VEHICLES_EMPTY_TIMEOUT = 1200;`
+
+## VISUAL: Terrain Grid
+Sets the desired terrain resolution in meters.
+- 10 "Far"
+- 20 "Medium"
+- 30 "Short"
+- 50 "Free"
+
+default: `CTI_GRAPHICS_TG_MAX = 20;`
+
+## VISUAL: View Distance
+- 1000,1500,2000,2500,3000,3500,4000,4500,5000 in Meters
+
+default: `CTI_GRAPHICS_VD_MAX = 4000;`
+
+## AI: Teams (Coop disables AI on player side)
+- 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15 Slots
+
+default: `CTI_AI_TEAMS_ENABLED = 0;`
+
+## AI: Team Size (AI)
+- 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,35,40,45,50,60,70,80,90,100
+
+default: `CTI_AI_TEAMS_GROUPSIZE = 10;`
+
+## AI Vehicles locked?
+- 0 "Disabled - needed if you want to transport AI Teams"
+- 1 "Enabled (default)"
+
+default: `CTI_AI_VEHICLE_LOCK = 1;`
+
+## SPECIAL: Enable Rescue Vehicle as Salvager
+- 0 "Disabled"
+- 1 "Enabled"
+- 2 "Enabled with siren"
+
+default: `CTI_SALVAGE_SPECIAL = 0;`
+
+## LOG: Set level of Logging";
+- 0 "Error"
+- 1 "Warning"
+- 2 "Information"
+- 3 "Debug"
+
+default: `CTI_Log_Level = 0;`
