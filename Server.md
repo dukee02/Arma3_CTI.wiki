@@ -78,7 +78,7 @@ default SPE: `CTI_IFA_NEW = 2;`
 
 default: `CTI_GER_SIDE = 0;`
 
-Soviet Side
+## Soviet Side
 - -1 "deactivated"
 - 0 "BLUFOR (West)"
 - 1 "OPFOR (East)"
@@ -87,7 +87,7 @@ Soviet Side
 default IFA3: `CTI_SOV_SIDE = 1;`
 default SPE: `CTI_SOV_SIDE = -1;`
 
-US Side
+## US Side
 - -1 "deactivated"
 - 0 "BLUFOR (West)"
 - 1 "OPFOR (East)"
@@ -96,7 +96,7 @@ US Side
 default IFA3: `CTI_US_SIDE = 2;`
 default SPE: `CTI_US_SIDE = 1;`
 
-UK Side
+## UK Side
 - -1 "deactivated"
 - 0 "BLUFOR (West)"
 - 1 "OPFOR (East)"
@@ -105,7 +105,7 @@ UK Side
 default IFA3: `CTI_UK_SIDE = 2;`
 default SPE: `CTI_UK_SIDE = -1;`
 
-FR Side (SPE cDLC needed)
+## FR Side (SPE cDLC needed)
 - -1 "deactivated"
 - 0 "BLUFOR (West)"
 - 1 "OPFOR (East)"
