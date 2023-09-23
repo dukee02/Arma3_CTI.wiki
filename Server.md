@@ -68,7 +68,6 @@ default: `CTI_ADD_MODULE = 0;`
 - 2 "SPE only"
 
 default IFA3: `CTI_IFA_NEW = 0;`
-
 default SPE: `CTI_IFA_NEW = 2;`
 
 ## German Side
