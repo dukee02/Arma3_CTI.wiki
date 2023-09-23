@@ -114,8 +114,8 @@ default SPE: `CTI_UK_SIDE = -1;`
 default: `CTI_FR_SIDE = -1;`
 
 ## INDEPENDENT Town Nation 
-change for easyer town defending or all nations are seperated into EAST and WEST
-!!! Attention with SPE only, take care that townsmode set to 50:50 !!!
+change for easyer town defending or all nations are seperated into EAST and WEST   
+!!! Attention, take care that townsmode set to 50:50 if option 2 is set and no nation on INDEPENDENT !!!
 - 0 "FFI - very easy [IFA3 / SPE]"
 - 1 "Polish Units - easy [IFA3 needed]"
 - 2 "3rd Party (needs one Side on GUER or set 50:50 at townsmode)"
