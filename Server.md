@@ -7,6 +7,7 @@ In our VIO-BECTI you have a lot options to setup you mission you've like to play
 In vanilla most of the parameters are the basic ones you can find in other BECTIs too. Only a few are specific for it.
 
 ## Module: VAM (Vehicle Appearance Manager)
+* apply after loading: YES
 This module by UNIT_normal adds a menue what can change the vehicle appearance in the mission (camo, cosmetic items)
 - 0 "Disabled"
 - 1 "Enabled"
@@ -14,6 +15,7 @@ This module by UNIT_normal adds a menue what can change the vehicle appearance i
 default: `CTI_VAM_MODULE  = 0;`
 
 ## Main Camo
+* apply after loading: YES
 Changes the mainly used camo and the starting camo of players.
 - 0 "Standard"
 - 1 "Jungle (APEX)"
@@ -22,12 +24,16 @@ Changes the mainly used camo and the starting camo of players.
 default: `CTI_CAMO_ACTIVATION  = 0;`
 
 ## INDEPENDENT Town Nation
+* apply after loading: YES
+Set the nation on "green" towns.
 - 0 "AAF"
 - 1 "LDF"
 
 default: `CTI_GUER_TOWNS  = 0;`
 
 ## FLAG: Flagtexture of the West-Side";
+* apply after loading: YES
+Changes the flagtextures of camps and depots for all towns hold by this side.
 - 0 "Standard Blue"
 - 1 "NATO"
 - 2 "CSAT"
@@ -55,6 +61,7 @@ default: `CTI_GUER_FLAG = 0;`
 # BECTI SPE IFA3
 
 ## Modules: Additional Modules to activate
+* apply after loading: YES
 - 0 "Disabled"
 - 1 "Igiload"
 - 2 "Vehicle Appearance Module"
@@ -63,6 +70,7 @@ default: `CTI_GUER_FLAG = 0;`
 default: `CTI_ADD_MODULE = 0;`
 
 ## IFA3 - SPE setup
+* apply after loading: YES, but can cause issues if disabled units stored in the save!
 - 0 "IFA3 only"
 - 1 "IFA3 + SPE"
 - 2 "SPE only"
@@ -71,6 +79,7 @@ default IFA3: `CTI_IFA_NEW = 0;`
 default SPE: `CTI_IFA_NEW = 2;`
 
 ## German Side
+* apply after loading: YES, but can cause issues if disabled units stored in the save!
 - -1 "deactivated"
 - 0 "BLUFOR (West)"
 - 1 "OPFOR (East)"
@@ -79,6 +88,7 @@ default SPE: `CTI_IFA_NEW = 2;`
 default: `CTI_GER_SIDE = 0;`
 
 ## Soviet Side
+* apply after loading: YES, but can cause issues if disabled units stored in the save!
 - -1 "deactivated"
 - 0 "BLUFOR (West)"
 - 1 "OPFOR (East)"
@@ -88,6 +98,7 @@ default IFA3: `CTI_SOV_SIDE = 1;`
 default SPE: `CTI_SOV_SIDE = -1;`
 
 ## US Side
+* apply after loading: YES, but can cause issues if disabled units stored in the save!
 - -1 "deactivated"
 - 0 "BLUFOR (West)"
 - 1 "OPFOR (East)"
@@ -97,6 +108,7 @@ default IFA3: `CTI_US_SIDE = 2;`
 default SPE: `CTI_US_SIDE = 1;`
 
 ## UK Side
+* apply after loading: YES, but can cause issues if disabled units stored in the save!
 - -1 "deactivated"
 - 0 "BLUFOR (West)"
 - 1 "OPFOR (East)"
@@ -106,6 +118,7 @@ default IFA3: `CTI_UK_SIDE = 2;`
 default SPE: `CTI_UK_SIDE = -1;`
 
 ## FR Side (SPE cDLC needed)
+* apply after loading: YES, but can cause issues if disabled units stored in the save!
 - -1 "deactivated"
 - 0 "BLUFOR (West)"
 - 1 "OPFOR (East)"
@@ -114,6 +127,7 @@ default SPE: `CTI_UK_SIDE = -1;`
 default: `CTI_FR_SIDE = -1;`
 
 ## INDEPENDENT Town Nation 
+* apply after loading: YES, but can cause issues if disabled units stored in the save!
 change for easyer town defending or all nations are seperated into EAST and WEST   
 !!! Attention, take care that townsmode set to 50:50 if option 2 is set and no nation on INDEPENDENT !!!
 - 0 "FFI - very easy [IFA3 / SPE]"
@@ -123,6 +137,7 @@ change for easyer town defending or all nations are seperated into EAST and WEST
 default: `CTI_GUER_TOWNS = 2;`
 
 ## BLUFOR (West) Town Nation
+* apply after loading: YES, but can cause issues if disabled units stored in the save!
 change the defending Town Units | only needed if 2 nations at one side
 - -1 "no changes"
 - 0 "Germany"
@@ -134,6 +149,7 @@ change the defending Town Units | only needed if 2 nations at one side
 default: `CTI_GUER_TOWNS = -1;`
 
 ## OPFOR (East) Town Nation
+* apply after loading: YES, but can cause issues if disabled units stored in the save!
 change the defending Town Units | only needed if 2 nations at one side
 - -1 "no changes"
 - 0 "Germany"
@@ -145,6 +161,7 @@ change the defending Town Units | only needed if 2 nations at one side
 default: `CTI_EAST_TOWNS = -1;`
 
 ## BLUFOR (West) Player+AI Nation
+* apply after loading: YES, but can cause issues if disabled units stored in the save!
 change the startup Loadout and AI Units | only needed if 2 nations at one side
 - -1 "no changes"
 - 0 "Germany"
@@ -156,6 +173,7 @@ change the startup Loadout and AI Units | only needed if 2 nations at one side
 default: `CTI_WEST_AI = -1;`
 
 ## OPFOR (East) Player+AI Nation
+* apply after loading: YES, but can cause issues if disabled units stored in the save!
 change the startup Loadout and AI Units | only needed if 2 nations at one side
 - -1 "no changes"
 - 0 "Germany"
@@ -167,6 +185,7 @@ change the startup Loadout and AI Units | only needed if 2 nations at one side
 default: `CTI_EAST_AI = -1;`
 
 ## Main Camo
+* apply after loading: YES
 - 0 "Standard"
 - 1 "Winter"
 - 2 "Desert"
@@ -175,6 +194,8 @@ default: `CTI_EAST_AI = -1;`
 default: `CTI_CAMO_ACTIVATION = 0;`
 
 ## FLAG: Flagtexture of the West-Side
+* apply after loading: YES
+Changes the flagtextures of camps and depots for all towns hold by this side.
 - 0 "Standard Blue"
 - 1 "German Wehrmacht"
 - 2 "USSR"
@@ -184,6 +205,8 @@ default: `CTI_CAMO_ACTIVATION = 0;`
 default: `CTI_WEST_FLAG = 0;`
 
 ## FLAG: Flagtexture of the East-Side
+* apply after loading: YES
+Changes the flagtextures of camps and depots for all towns hold by this side.
 - 0 "Standard Blue"
 - 1 "German Wehrmacht"
 - 2 "USSR"
@@ -193,6 +216,8 @@ default: `CTI_WEST_FLAG = 0;`
 default: `CTI_EAST_FLAG = 0;`
 
 ## FLAG: Flagtexture of the Independent-Side
+* apply after loading: YES
+Changes the flagtextures of camps and depots for all towns hold by this side.
 - 0 "Standard Blue"
 - 1 "German Wehrmacht"
 - 2 "USSR"
@@ -205,14 +230,17 @@ default: `CTI_GUER_FLAG = 0;`
 The parameters setup you can use for all versions of our CTI.
 
 ## PERSIST: Mode
-Set the amount of saves you will store on your server, from one single save for ALL VIO-BECTIs (you've better use the reset for new missions) up to store every map and ara in a single save. All saves got stored in the server.vars.armaprofile file locates same as this file: https://community.bistudio.com/wiki/server.armaprofile
-- -3 "Reset (1 Save for each mission)"
-- -2 "Reset (1 Save for each era VIO-BECTI-Vanilla)"
-- -1 "Reset (1 Save for all VIO-BECTIs)"
-- 0 "Disabled"
-- 1 "Enabled (1 Save for all VIO-BECTIs)"
-- 2 "Enabled (1 Save for each era VIO-BECTI-Vanilla)"
-- 3 "Enabled (1 Save for each mission)"
+Set the amount of saves you will store on your server, from one single save for ALL VIO-BECTIs up to store every map and ara in a single save. 
+**If you play local don't click on "continue" with this option enabled!**
+To reset the mission and start new use the "reset" option once (to reset the right save simply use the negated save option). 
+All saves got stored in the server.vars.armaprofile file locates same as this file: https://community.bistudio.com/wiki/server.armaprofile deleteing this file will also reset the mission.
+- -3 Reset save, 1 save for each mission file mode
+- -2 Reset save, 1 save for each type of BECTI mission (ww2, Cold war, vanilla)
+- -1 Reset Save, 1 Save that applies to all BECTI Missions regardless of type
+- 0 Disabled
+- 1 Enabled Save, 1 Save that applies to all BECTI Missions regardless of type
+- 2 Enabled save, 1 save for each type of BECTI mission (ww2, Cold war, vanilla)
+- 3 Enabled save, 1 save for each mission file mode
 
 default: `CTI_PERSISTANT = 0;`
 
@@ -230,6 +258,7 @@ Simply sets the periode the save should sheduled (but can be delayed on larger s
 default: `CTI_SAVE_PERIODE = 900;`
 
 ## PERFORMANCE: Performance check and helpers
+* apply after loading: YES
 On active Persistence, log unit infos to .rpt and maybe disband stuck AI teams
 - 0 "Disabled"
 - 1 "only Information"
@@ -238,6 +267,7 @@ On active Persistence, log unit infos to .rpt and maybe disband stuck AI teams
 default: `CTI_PERFORMANCE_CHECK = 1;`
 
 ## UPGRADE: Max Level Gear
+* apply after loading: YES, if loaded research is lower
 Sets the max allowed researchable tech for both sides.
 - 0 - 9 (depends on activated stuff, gets adjust to lower)
 - 10 "Automatic Maximum"
@@ -245,6 +275,7 @@ Sets the max allowed researchable tech for both sides.
 default: `CTI_ECONOMY_LEVEL_GEAR = 10;`
 
 ## UPGRADE: Max Level Infantry
+* apply after loading: YES, if loaded research is lower
 Sets the max allowed researchable tech for both sides.
 - 0 - 9 (depends on activated stuff, gets adjust to lower)
 - 10 "Automatic Maximum"
@@ -252,6 +283,7 @@ Sets the max allowed researchable tech for both sides.
 default: `CTI_ECONOMY_LEVEL_INFANTRY = 10;`
 
 ## UPGRADE: Max Level Wheeled
+* apply after loading: YES, if loaded research is lower
 - -1 "Disable this units"
 - 0 - 9  (depends on activated stuff, gets adjust to lower)
 - 10 "Automatic Maximum"
@@ -259,6 +291,7 @@ default: `CTI_ECONOMY_LEVEL_INFANTRY = 10;`
 default: `CTI_ECONOMY_LEVEL_WHEELED = 10;`
 
 ## UPGRADE: Max Level Tracked
+* apply after loading: YES, if loaded research is lower
 - -1 "Disable this units"
 - 0 - 9  (depends on activated stuff, gets adjust to lower)
 - 10 "Automatic Maximum"
@@ -266,6 +299,7 @@ default: `CTI_ECONOMY_LEVEL_WHEELED = 10;`
 default: `CTI_ECONOMY_LEVEL_TRACKED = 10;`
 
 ## UPGRADE: Max Level Naval
+* apply after loading: YES, if loaded research is lower
 - -1 "Disable this units"
 - 0 - 9  (depends on activated stuff, gets adjust to lower)
 - 10 "Automatic Maximum"
@@ -273,6 +307,7 @@ default: `CTI_ECONOMY_LEVEL_TRACKED = 10;`
 default: `CTI_ECONOMY_LEVEL_NAVAL = 10;`
 
 ## UPGRADE: Max Level Air
+* apply after loading: YES, if loaded research is lower
 - -1 "Disable this units"
 - 0 - 9  (depends on activated stuff, gets adjust to lower)
 - 10 "Automatic Maximum"
@@ -280,6 +315,7 @@ default: `CTI_ECONOMY_LEVEL_NAVAL = 10;`
 default: `CTI_ECONOMY_LEVEL_AIR = 10;`
 
 ## UNITS_UPGRADE: Aircraft Basic equipment
+* apply after loading: YES, if loaded research is lower
 Sets the max reseachable tier of unguided rocket and bombs 
 - -1 "No basic Rockets/Bombs"
 - 0 - 9 (depends on activated stuff, gets adjust to lower)
@@ -288,6 +324,7 @@ Sets the max reseachable tier of unguided rocket and bombs
 default: `CTI_VEHICLES_AIR_FFAR = 10;`
 
 ## UNITS_UPGRADE: Aircraft AA Missiles
+* apply after loading: YES, if loaded research is lower
 - -1 "No AA Missiles"
 - 0 - 9 (depends on activated stuff, gets adjust to lower)
 - 10 "Automatic Maximum"
@@ -295,6 +332,7 @@ default: `CTI_VEHICLES_AIR_FFAR = 10;`
 default: `CTI_VEHICLES_AIR_AA = 10;`
 
 ## UNITS_UPGRADE: Aircraft advanced AT Missiles
+* apply after loading: YES, if loaded research is lower
 - -1 "No advanced AT Missiles"
 - 0 - 9 (depends on activated stuff, gets adjust to lower)
 - 10 "Automatic Maximum"
@@ -302,18 +340,21 @@ default: `CTI_VEHICLES_AIR_AA = 10;`
 default: `CTI_VEHICLES_AIR_AT = 10;`
 
 ## UPGRADE: Max Level Defense
+* apply after loading: YES, if loaded research is lower
 - 0 - 9 (depends on activated stuff, gets adjust to lower)
 - 10 "Automatic Maximum"
 
 default: `CTI_ECONOMY_LEVEL_DEFENSE = 10;`
 
 ## UPGRADE: Pre researched Factory level
+* apply after loading: NO
 (Barracks,Wheeled,Tracked,Air,Naval,Gear)
 - 0 - 9 "start with level x (or max)"
 
 default: `CTI_FACTORY_LEVEL_PRESET = 0;`
 
 ## UPGRADE: Pre researched level
+* apply after loading: NO
 (Air FFAR,Air AT,Air AA,Towns,Supply,Defense)
 - 0 - 9 "start with level x (or max)"
 - 111000
@@ -322,6 +363,7 @@ The level presets ar special parameters, in the background only on dedicated ser
 default: `CTI_ECONOMY_LEVEL_PRESET = 111000;`
 
 ## UPGRADE: Max Time needed for upgrades
+* apply after loading: YES
 (concerns higher tier upgrades)
 - 300 "300s"
 - 400 "400s"
@@ -337,6 +379,7 @@ default: `CTI_ECONOMY_LEVEL_PRESET = 111000;`
 default: `CTI_ECONOMY_UPGRADE_TIMECAP = 600;`
 
 ## UPGRADE: Buildtime multiplier
+* apply after loading: YES
 min = base/2 | max = base*20 (times base = Inf:[2s]|Wheeled,Ship:[5s]|Tracked,Air:[10s])
 - 1 - 6
 - 8
@@ -345,23 +388,27 @@ min = base/2 | max = base*20 (times base = Inf:[2s]|Wheeled,Ship:[5s]|Tracked,Ai
 default: `CTI_ECONOMY_TIME_MULTI = 4;`
 
 ## AI: Keep units on JIP
+* apply after loading: YES
 - 0 "No"
 - 1 "Yes"
 
 default: `CTI_AI_TEAMS_JIP_PRESERVE = 0;`
 
 ## AI: Commander
+* apply after loading: YES
 - 0 "Disabled"
 - 1 "Enabled"
 
 default: `CTI_AI_COMMANDER_ENABLED = 1;`
 
 ## AI: Team Size (Player)";
+* apply after loading: YES
 - 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,35,40,45,50,60,70,80,90,100
 
 default: `CTI_AI_PLAYER_TEAMS_GROUPSIZE = 10;`
 
 ## AI: Skill (all AI units)";
+* apply after loading: YES
 - 0 "Novice"
 - 1 "Rookie"
 - 2 "Recruit"
@@ -371,37 +418,44 @@ default: `CTI_AI_PLAYER_TEAMS_GROUPSIZE = 10;`
 default: `CTI_AI_SKILL_BASE = 2;`
 
 ## BASE: Maximum Size (Area)
+* apply after loading: YES
 - 0 - 8
 
 default: `CTI_BASE_AREA_MAX = 4;`
 
 ## BASE: Auto Manned Defenses
+* apply after loading: YES
 - 0,5,10,15,20,25,30,35,40,45,50
 
 default: `CTI_BASE_DEFENSES_AUTO_LIMIT = 30;`
 
 ## BASE: Auto Defenses Range in m
+* apply after loading: YES
 - 50,100,150,200,250,300,350,400,450,500,600,700,800,900,1000
 
 default: `CTI_BASE_DEFENSES_AUTO_RANGE = 500;`
 
 ## BASE: HQ Deploy Cost in Supply
+* apply after loading: YES
 - 500,600,700,800,900,1000,2000,3000,4000,5000,10000
 
 default: `CTI_BASE_HQ_DEPLOY_COST = 1000;`
 
 ## BASE: HQ Repairable
+* apply after loading: YES
 - 0 "Disabled"
 - 1 "Enabled"
 
 default: `CTI_BASE_HQ_REPAIR = 1;`
 
 ## BASE: Structure resell ratio in %
+* apply after loading: YES
 - 0,10,20,30,40,50,60,70,80,90,100
 
 default: `CTI_BASE_STRUCTURE_RESELL_RATIO = 50;`
 
 ## BASE: Handle Building destruction
+* apply after loading: YES
 - 0 "delete building"
 - 1 "repair building, no penalty"
 - 2 "repair building with full prise, if can paied"
@@ -410,11 +464,13 @@ default: `CTI_BASE_STRUCTURE_RESELL_RATIO = 50;`
 default: `CTI_BASE_BUILDING_DAMAGE_SYSTEM = 0;`
 
 ## BASE: FOB Limit
+* apply after loading: YES
 - 0 - 10
 
 default: `CTI_BASE_FOB_MAX = 6;`
 
 ## BASE: Start Near towns
+* apply after loading: YES
 - 0 "Disabled"
 - 1000 "1 KM"
 - 2000 "2 KM"
@@ -424,6 +480,7 @@ default: `CTI_BASE_FOB_MAX = 6;`
 default: `CTI_BASE_START_TOWN = 2000;`
 
 ## BASE: Start-up Placement";
+* apply after loading: YES
 - 100000 "Use Default"
 - 1000 "1 KM"
 - 2000 "2 KM"
@@ -435,12 +492,14 @@ default: `CTI_BASE_START_TOWN = 2000;`
 default: `CTI_BASE_STARTUP_PLACEMENT = 6000;`
 
 ## BASE: Worker Limit
+* apply after loading: YES
 (Automatical repairs Buildings and Vehicles over time)
 - 5,10,15,20,30,40,50
 
 default: `CTI_BASE_WORKERS_LIMIT = 20;`
 
 ## INCOME: Delay
+* apply after loading: YES
 - 30 "30 Seconds"
 - 45 "45 Seconds"
 - 60 "01:00 Minutes"
@@ -453,48 +512,57 @@ default: `CTI_BASE_WORKERS_LIMIT = 20;`
 default: `CTI_ECONOMY_INCOME_CYCLE = 120;`
 
 ## INCOME: Currency
+* apply after loading: YES
 - 0 "Money and Supply"
 - 1 "only Money"
 
 default: `CTI_ECONOMY_CURRENCY_SYSTEM = 0;`
 
 ## INCOME: Bounty upon entity killed";
+* apply after loading: YES
 - 0 "0% disabled"
 - 10,20,...,60 "10%","20%",...,"60%"
 
 default: `CTI_VEHICLES_BOUNTY = 40;`
 
 ## INCOME: Starting Funds (East Commander)
+* apply after loading: NO
 - 10000,15000,20000,25000,30000,35000,40000,45000,50000,60000,80000,100000,200000,300000,400000,500000,600000,700000,800000
 
 default: `CTI_ECONOMY_STARTUP_FUNDS_EAST_COMMANDER = 50000;`
 
 ## INCOME: Starting Funds (East Players)
+* apply after loading: NO
 - 4000,5000,6000,8000,10000,12500,15000,20000,30000,35000,40000,45000,50000,60000,70000,80000,90000,100000
 
 default: `CTI_ECONOMY_STARTUP_FUNDS_EAST = 20000;`
 
 ## INCOME: Starting Supply (East)";
+* apply after loading: NO
 - 3000,5000,7000,9000,10000,20000,25000,50000,75000,110000,130000,150000,170000,200000,300000
 
 default: `CTI_ECONOMY_STARTUP_SUPPLY_EAST = 25000;`
 
 ## INCOME: Starting Funds (West Commander)
+* apply after loading: NO
 - 10000,15000,20000,25000,30000,35000,40000,45000,50000,60000,80000,100000,200000,300000,400000,500000,600000,700000,800000
 
 default: `CTI_ECONOMY_STARTUP_FUNDS_WEST_COMMANDER = 50000;`
 
 ## INCOME: Starting Funds (West Players)
+* apply after loading: NO
 - 4000,5000,6000,8000,10000,12500,15000,20000,30000,35000,40000,45000,50000,60000,70000,80000,90000,100000
 
 default: `CTI_ECONOMY_STARTUP_FUNDS_WEST = 20000;`
 
 ## INCOME: Starting Supply (West)
+* apply after loading: NO
 - 3000,5000,7000,9000,10000,20000,25000,50000,75000,110000,130000,150000,170000,200000,300000
 
 default: `CTI_ECONOMY_STARTUP_SUPPLY_WEST = 25000;`
 
 ## INCOME: Towns Occupation
+* apply after loading: YES
 Stops the income of this town as long as its occupied.
 - 0 "Disabled"
 - 1 "Enabled"
@@ -502,56 +570,67 @@ Stops the income of this town as long as its occupied.
 default: `CTI_ECONOMY_TOWNS_OCCUPATION = 0;`
 
 ## COST: Weapons and Ammo
+* apply after loading: YES
 - 10,20,40,50,75,100,150,200,250,300,350,400,500
 
 default: `CTI_ECONOMY_PRIZE_WEAPONS = 75;`
 
 ## COST: Equipment (Uniforms, Vests, ...)
+* apply after loading: YES
 - 10,20,40,50,75,100,150,200,250,300,350,400,500
 
 default: `CTI_ECONOMY_PRIZE_EQUIPMENT = 50;`
 
 ## COST: Infantry
+* apply after loading: YES
 - 50,75,100,150,200,250,300,350,400,500,750,1000,1250,1500,1750,2000
 
 default: `CTI_ECONOMY_PRIZE_INFANTRY = 100;`
 
 ## COST: Wheeled
+* apply after loading: YES
 - 200,500,1000,1500,2000,3000,4000,5000,7500,10000
 
 default: `CTI_ECONOMY_PRIZE_WHEELED = 500;`
 
 ## COST: Tracked
+* apply after loading: YES
 - 500,1000,1500,2000,3000,4000,5000,7500,10000,12500,15000,17500,20000,25000
 
 default: `CTI_ECONOMY_PRIZE_TRACKED = 5000;`
 
 ## COST: Air
+* apply after loading: YES
 - 1000,2000,3000,4000,5000,7500,10000,12500,15000,17500,20000,30000,40000,50000,60000,70000,80000,100000
 
 default: `CTI_ECONOMY_PRIZE_AIR = 3000;`
 
 ## COST: Naval
+* apply after loading: YES
 - 200,500,1000,1500,2000,3000,4000,5000,7500,10000
 
 default: `CTI_ECONOMY_PRIZE_NAVAL = 500;`
 
 ## COST: Level Multiplier
+* apply after loading: YES
 - 50,100,200,300,400,500,600,700,800,900,1000 in %
 
 default: `CTI_ECONOMY_LEVEL_MULTI = 400;`
 
 ## COST: Research Multiplier
+* apply after loading: YES
 - 50,100,200,300,400,500,600,700,800,900,1000,1500,2000 in %
 
 default: `CTI_ECONOMY_RESEARCH_MULTI = 1000;`
 
 ## COST: Additional Price for armed units (adds prize*level)
+* apply after loading: YES
 - 100,200,300,500,1000,1250,1500,1750,2000,3000,5000,7500,10000
 
 default: `CTI_ECONOMY_PRIZE_ARMED = 5000;`
 
 ## WEATHER: Inital Time
+* apply after loading: YES
 - -6 "12 AM | 0:00"
 - -5 "1 AM | 1:00"
 - -4 "2 AM | 2:00"
@@ -581,16 +660,19 @@ default: `CTI_ECONOMY_PRIZE_ARMED = 5000;`
 default: `CTI_WEATHER_INITIAL = -1;`
 
 ## WEATHER: Day Duration
+* apply after loading: YES
 - 1,2,3,4,5,6,7,8,9,10,11,12 hours
 
 default: `CTI_WEATHER_FAST = 12;`
 
 ## WEATHER: Night Duration
+* apply after loading: YES
 - 1,2,3,4,5,6,7,8,9,10,11,12 hours
 
 default: `CTI_WEATHER_FAST_NIGHT = 1;`
 
 ## WEATHER: Simple presets
+* apply after loading: YES
 - 0 "Sunny start, random normal weather"
 - 1 "Sunny"
 - 2 "normal light weather"
@@ -599,6 +681,7 @@ default: `CTI_WEATHER_FAST_NIGHT = 1;`
 default: `CTI_WEATHER_CHANGES = 1;`
 
 ## ARTILLERY: Setup
+* apply after loading: YES
 - -2 "Disabled"
 - -1 "Ballistic Computer"
 - 5000,10000,15000,20000,30000,40000,120000 "range in meters (can make units unusable)"
@@ -606,23 +689,27 @@ default: `CTI_WEATHER_CHANGES = 1;`
 default: `CTI_ARTILLERY_SETUP = 15000;`
 
 ## ARTILLERY: Delay between each fire mission
+* apply after loading: YES
 - 0,60,120,180,240,300,600 in seconds
 
 default: `CTI_ARTILLERY_TIMEOUT = 180;`
 
 ## GAMEPLAY: Kick Team Stackers
+* apply after loading: YES
 - 0 "Disabled"
 - 1-5 "+x Player Advantage"
 
 default: `CTI_GAMEPLAY_TEAMSTACK_DISABLE = 0;`
 
 ## GAMEPLAY: Kick Team Swappers
+* apply after loading: YES
 - 0 "Disabled"
 - 1 "Enabled"
 
 default: `CTI_GAMEPLAY_TEAMSWAP_DISABLE = 0;`
 
 ## GAMEPLAY: Fieldrepair
+* apply after loading: YES
 Fieldrepair is a option by [STELS]Zealot to repair a vehicle once for free on the field witout an repair vehicle rearby.
 - 0 "Disabled"
 - 1 "Enabled"
@@ -630,6 +717,7 @@ Fieldrepair is a option by [STELS]Zealot to repair a vehicle once for free on th
 default: `CTI_FIELDREPAIR_ENABLED = 0;`
 
 ## Arma3 Revive Mode
+* apply after loading: YES
 See: https://community.bistudio.com/wiki/Arma_3:_Revive
 - 0 Disabled
 - 1 Enabled for all players
@@ -637,6 +725,7 @@ See: https://community.bistudio.com/wiki/Arma_3:_Revive
 default: `REVIVE_MODE = 0;`
 
 ## Arma3 Unconscious State Mode
+* apply after loading: YES
 See part Damage Modeling: https://community.bistudio.com/wiki/Arma_3:_Revive
 - 0 Basic
 - 1 Advanced
@@ -644,6 +733,7 @@ See part Damage Modeling: https://community.bistudio.com/wiki/Arma_3:_Revive
 default: `UNCONSCIOUS_STATE_MODE = 0;`
 
 ## RESPAWN: AI Members
+* apply after loading: YES
 Can you take over an AI team member?
 - 0 "Disabled"
 - 1 "Enabled"
@@ -651,6 +741,7 @@ Can you take over an AI team member?
 default: `CTI_RESPAWN_AI = 1;`
 
 ## RESPAWN: Camps
+* apply after loading: YES
 Say who can respawn on the town camps.
 - 0 "Disabled"
 - 1 "Classic"
@@ -660,6 +751,7 @@ Say who can respawn on the town camps.
 default: `CTI_RESPAWN_CAMPS_MODE = 1;`
 
 ## RESPAWN: Enemy near
+* apply after loading: YES
 Prevents respawn if enemys are near or not.
 - 0 "Disabled"
 - 1 "West | East"
@@ -668,11 +760,13 @@ Prevents respawn if enemys are near or not.
 default: `CTI_RESPAWN_CAMPS_RULE_MODE = 2;`
 
 ## RESPAWN: Delay
+* apply after loading: YES
 - 15,20,25,30,35,40,45,50,55,60 in Seconds
 
 default: `CTI_RESPAWN_TIMER = 20;`
 
 ## RESPAWN: Penalty
+* apply after loading: YES
 Say what your death costs you to get your gear back.
 - 0 "Disabled"
 - 1 "Default Gear"
@@ -683,23 +777,27 @@ Say what your death costs you to get your gear back.
 default: `CTI_RESPAWN_PENALTY = 2;`
 
 ## RESPAWN: Structure Range (FOB/Town camps)
+* apply after loading: YES
 Sets the respawn range.
 - 500,750,1000,1500,2000,2500,3000,4000 in Meters
 
 default: `CTI_RESPAWN_FOB_RANGE = 1000;`
 
 ## RESPAWN: Mobile
+* apply after loading: YES
 - 0 "Disabled"
 - 1 "Enabled"
 
 default: `CTI_RESPAWN_MOBILE = 1;`
 
 ## RESPAWN: Mobile Range (AI/Medical vehicles)
+* apply after loading: YES
 - 50,100,150,200,250,300,350,400,450,500,550,600,650,700,750,800,850,900,950,1000,1500,2000 in Meters
 
 default: `CTI_RESPAWN_MOBILE_RANGE = 600;`
 
 ## TOWNS: Amount
+* apply after loading: YES
 How many towns are active on the map, see the map entry to check the differences.
 - 0 "Extra Small"
 - 1 "Small"
@@ -715,6 +813,7 @@ How many towns are active on the map, see the map entry to check the differences
 default: `CTI_TOWNS_AMOUNT = 9;`
 
 ## TOWNS: Camps
+* apply after loading: YES
 Prevents camp spawns.
 - 0 "Disabled"
 - 1 "Enabled"
@@ -722,6 +821,7 @@ Prevents camp spawns.
 default: `CTI_TOWNS_CAMPS_CREATE = 1;`
 
 ## TOWNS: Capture Mode (Camps)
+* apply after loading: YES
 What is needed to capture the towns main depot.
 - 0 "Classic"
 - 1 "Threshold"
@@ -730,6 +830,7 @@ What is needed to capture the towns main depot.
 default: `CTI_TOWNS_CAPTURE_MODE = 1;`
 
 ## TOWNS: Equipment Purchase
+* apply after loading: YES
 Changes if you can purchase equipment in towns and where.
 - 0 "Disabled"
 - 1 "Camps"
@@ -739,18 +840,21 @@ Changes if you can purchase equipment in towns and where.
 default: `CTI_TOWNS_GEAR = 2;`
 
 ## TOWNS: Protection Range for Base building
+* apply after loading: YES
 Prevents base building near towns.
 - 0,100,250,500,750,1000,1250,1500 in Meters
 
 default: `CTI_TOWNS_BUILD_PROTECTION_RANGE = 0;`
 
 ## TOWNS: Max Time before town units despawn
+* apply after loading: YES
 How long stay the town active before the units despawn.
 - 300,600,900,1200,1500,1800 in Seconds
 
 default: `CTI_TOWNS_ACTIVE_TIME = 300;`
 
 ## TOWNS: Occupation
+* apply after loading: YES
 The max amount of units can spawn for these towns.
 - 0 "Disabled"
 - 1 "Light"
@@ -761,6 +865,7 @@ The max amount of units can spawn for these towns.
 default: `CTI_TOWNS_OCCUPATION = 2;`
 
 ## TOWNS: Independent
+* apply after loading: YES
 The max amount of units can spawn for these towns.
 - 0 "Disabled"
 - 1 "Light"
@@ -771,6 +876,7 @@ The max amount of units can spawn for these towns.
 default: `CTI_TOWNS_RESISTANCE = 1;`
 
 ## TOWNS: Purchase Infantry
+* apply after loading: YES
 Set if you can hire soldiers in towns.
 - 0 "Disabled"
 - 1 "Enabled"
@@ -778,12 +884,14 @@ Set if you can hire soldiers in towns.
 default: `CTI_UNITS_TOWN_PURCHASE = 1;`
 
 ## TOWNS: Distance of precaptured Towns
+* apply after loading: NO
 Applies on Startingmodes with [Border] tag.
 - 0,1000,2000,3000,4000,5000,6000,7000,8000,9000,10000,12000,15000 in Meters
 
 default: `CTI_TOWNS_CAPTURED_DISTANCE = 2000;`
 
 ## TOWNS: Starting Mode
+* apply after loading: NO
 Sets the startup town splitting between the sides.
 - -1 "pre defined"
 - 0 "Resistance"
@@ -800,6 +908,7 @@ Sets the startup town splitting between the sides.
 default: `CTI_TOWNS_STARTING_MODE = 0;`
 
 ## TOWNS: Vehicle Lock
+* apply after loading: YES
 Sets if the town vehicles are locked, to prevent stealing these.
 - 0 "Unlocked"
 - 1 "Locked (Independent)"
@@ -809,6 +918,7 @@ Sets if the town vehicles are locked, to prevent stealing these.
 default: `CTI_TOWNS_VEHICLES_LOCK = 0;`
 
 ## UNITS: Show Map Infantry
+* apply after loading: YES
 Shows a small yellow infantry marker on the map for your sides infantry units,
 - 0 "Disabled"
 - 1 "Enabled"
@@ -816,6 +926,7 @@ Shows a small yellow infantry marker on the map for your sides infantry units,
 default: `CTI_MARKERS_INFANTRY = 0;`
 
 ## UNITS: Stamina Systems
+* apply after loading: YES
 Disables some parts of the Arma3 stamina and weapon sway system.
 - 0 "Enabled"
 - 1 "Disabled Fatigue"
@@ -825,17 +936,20 @@ Disables some parts of the Arma3 stamina and weapon sway system.
 default: `CTI_UNITS_FATIGUE = 0;`
 
 ## Units: Independent Salvager Limit
+* apply after loading: YES
 - 1,2,3,4,5,6,7,8,9,10
 
 default: `CTI_VEHICLES_SALVAGE_INDEPENDENT_MAX = 2;`
 
 ## UNITS: Vehicles Reycling Delay
+* apply after loading: YES
 Deletes empty vehicles after a few seconds, atm disabled in some parts!
 - 60,120,180,240,300,600,1200,1800,2400,3000,3600 in Seconds
 
 default: `CTI_VEHICLES_EMPTY_TIMEOUT = 1200;`
 
 ## VISUAL: Terrain Grid
+* apply after loading: YES
 Sets the desired terrain resolution in meters.
 - 10 "Far"
 - 20 "Medium"
@@ -845,22 +959,26 @@ Sets the desired terrain resolution in meters.
 default: `CTI_GRAPHICS_TG_MAX = 20;`
 
 ## VISUAL: View Distance
+* apply after loading: YES
 over all max view distance, made for balance
 - 1000,1500,2000,2500,3000,3500,4000,4500,5000 in Meters
 
 default: `CTI_GRAPHICS_VD_MAX = 4000;`
 
 ## AI: Teams (Coop disables AI on player side)
+* apply after loading: YES
 - 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15 Slots
 
 default: `CTI_AI_TEAMS_ENABLED = 0;`
 
 ## AI: Team Size (AI)
+* apply after loading: YES
 - 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,35,40,45,50,60,70,80,90,100
 
 default: `CTI_AI_TEAMS_GROUPSIZE = 10;`
 
 ## AI Vehicles locked?
+* apply after loading: YES
 If you want to load AI vehiles with igiload, it must be unlocked.
 - 0 "Disabled - needed if you want to transport AI Teams"
 - 1 "Enabled (default)"
@@ -868,6 +986,7 @@ If you want to load AI vehiles with igiload, it must be unlocked.
 default: `CTI_AI_VEHICLE_LOCK = 1;`
 
 ## SPECIAL: Enable Rescue Vehicle as Salvager
+* apply after loading: YES
 A special option to enable lights and/or sirens on salvagers if they are rescue vehicles.
 - 0 "Disabled"
 - 1 "Enabled"
@@ -876,6 +995,7 @@ A special option to enable lights and/or sirens on salvagers if they are rescue 
 default: `CTI_SALVAGE_SPECIAL = 0;`
 
 ## LOG: Set level of Logging
+* apply after loading: YES
 - 0 "Error"
 - 1 "Warning"
 - 2 "Information"
