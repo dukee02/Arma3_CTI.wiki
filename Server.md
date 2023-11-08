@@ -572,60 +572,71 @@ default: `CTI_ECONOMY_TOWNS_OCCUPATION = 0;`
 * apply after loading: YES
 
 ## COST: Weapons and Ammo
+The cost of Weapons mainly gets calculated with the baseprise set here, the level of the weapon and the level mulitplier. For ammo, the bullet count and caliber has an influence too.
+
 - 10,20,40,50,75,100,150,200,250,300,350,400,500
 
 default: `CTI_ECONOMY_PRIZE_WEAPONS = 75;`
 * apply after loading: YES
 
 ## COST: Equipment (Uniforms, Vests, ...)
+The cost of items mainly gets calculated with the baseprise set here, the level of the item and the level mulitplier if set.
 - 10,20,40,50,75,100,150,200,250,300,350,400,500
 
 default: `CTI_ECONOMY_PRIZE_EQUIPMENT = 50;`
 * apply after loading: YES
 
 ## COST: Infantry
+The cost of infantry units mainly gets calculated with the baseprise set here, the level of the unit and the level mulitplier if set.
 - 50,75,100,150,200,250,300,350,400,500,750,1000,1250,1500,1750,2000
 
 default: `CTI_ECONOMY_PRIZE_INFANTRY = 100;`
 * apply after loading: YES
 
 ## COST: Wheeled
+The cost of wheeled/light units mainly gets calculated with the baseprise set here, the level of the unit and the level mulitplier if set.
 - 200,500,1000,1500,2000,3000,4000,5000,7500,10000
 
 default: `CTI_ECONOMY_PRIZE_WHEELED = 500;`
 * apply after loading: YES
 
 ## COST: Tracked
+The cost of tracked/heavy units mainly gets calculated with the baseprise set here, the level of the unit and the level mulitplier if set.
 - 500,1000,1500,2000,3000,4000,5000,7500,10000,12500,15000,17500,20000,25000
 
 default: `CTI_ECONOMY_PRIZE_TRACKED = 5000;`
 * apply after loading: YES
 
 ## COST: Air
+The cost of air units mainly gets calculated with the baseprise set here, the level of the unit and the level mulitplier if set.
 - 1000,2000,3000,4000,5000,7500,10000,12500,15000,17500,20000,30000,40000,50000,60000,70000,80000,100000
 
 default: `CTI_ECONOMY_PRIZE_AIR = 3000;`
 * apply after loading: YES
 
 ## COST: Naval
+The cost of naval units mainly gets calculated with the baseprise set here, the level of the unit and the level mulitplier if set.
 - 200,500,1000,1500,2000,3000,4000,5000,7500,10000
 
 default: `CTI_ECONOMY_PRIZE_NAVAL = 500;`
 * apply after loading: YES
 
 ## COST: Level Multiplier
-- 50,100,200,300,400,500,600,700,800,900,1000 in %
+An multipier what adjust all kind of cost in the same way, gets added with the basic calculation.
+- 50,100,200,300,400,500,600,700,800,900,1000 in % divided 10
 
 default: `CTI_ECONOMY_LEVEL_MULTI = 400;`
 * apply after loading: YES
 
 ## COST: Research Multiplier
-- 50,100,200,300,400,500,600,700,800,900,1000,1500,2000 in %
+An multipier for the reseach costs to adjust all kinds of research.
+- 50,100,200,300,400,500,600,700,800,900,1000,1500,2000 in % divided 10
 
 default: `CTI_ECONOMY_RESEARCH_MULTI = 1000;`
 * apply after loading: YES
 
 ## COST: Additional Price for armed units (adds prize*level)
+An special additional price for units with a larger impact to the ballance like MBTs or strong planes.
 - 100,200,300,500,1000,1250,1500,1750,2000,3000,5000,7500,10000
 
 default: `CTI_ECONOMY_PRIZE_ARMED = 5000;`
