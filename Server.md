@@ -941,9 +941,9 @@ default: `CTI_MARKERS_INFANTRY = 0;`
 ## UNITS: Stamina Systems
 Disables some parts of the Arma3 stamina and weapon sway system.
 - 0 "Enabled"
-- 1 "Disabled Fatigue"
-- 2 "+ disable stamina (weapon sway)"
-- 3 "+ disabled -AimPrecision- coefficient"
+- 1 "Disabled Fatigue" You can run without pause.
+- 2 "+ disable stamina (weapon sway)" Longer running/walking without weapon sway, no longer get out of breath.
+- 3 "+ disabled -AimPrecision- coefficient" Stops the weapon sway in wrong stances for this weapon.
 
 default: `CTI_UNITS_FATIGUE = 0;`
 * apply after loading: YES
